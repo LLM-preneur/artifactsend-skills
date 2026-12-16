@@ -12,8 +12,9 @@ One link and one door for many documents. The sender sees who entered, who accep
 Needs the ArtifactSend MCP server (`make_data_room`, `room_report`). If missing:
 
 - Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Other agents: `npx artifactsend setup`.
-- Claude.ai or ChatGPT: custom connector `https://artifactsend.com/mcp`.
+- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+
+It signs in with OAuth in the browser. Never ask for a password, key or token.
 
 ## Step 2: put each document in
 
