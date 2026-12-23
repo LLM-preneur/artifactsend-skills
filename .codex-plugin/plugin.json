@@ -1,0 +1,31 @@
+{
+  "name": "artifactsend",
+  "version": "1.3.0",
+  "description": "Share a file, deck, HTML page or Claude artifact as a tracked link, and see who opened it, how far they read and what they asked. One link per person, data rooms, and updates at the same URL.",
+  "author": {
+    "name": "Vela Partners",
+    "url": "https://vela.partners"
+  },
+  "homepage": "https://artifactsend.com",
+  "repository": "https://github.com/LLM-preneur/skills",
+  "license": "MIT",
+  "keywords": [
+    "share",
+    "publish",
+    "html",
+    "link",
+    "docsend",
+    "data-room",
+    "pitch-deck",
+    "analytics"
+  ],
+  "interface": {
+    "displayName": "ArtifactSend",
+    "shortDescription": "Share a file or page as a tracked link.",
+    "longDescription": "Share a file, deck, HTML page or Claude artifact as a tracked link, and see who opened it, how far they read and what they asked. One link per person, data rooms, and updates at the same URL.",
+    "developerName": "Vela Partners",
+    "category": "Productivity",
+    "websiteURL": "https://artifactsend.com",
+    "logo": "./assets/icon.png"
+  }
+}
