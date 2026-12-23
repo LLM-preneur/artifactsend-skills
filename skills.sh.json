@@ -1,0 +1,38 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Publish and share",
+      "description": "Turn a file or page into a link people can open.",
+      "skills": [
+        "html-to-link",
+        "share-with-tracking",
+        "data-room"
+      ]
+    },
+    {
+      "title": "Send to many people",
+      "description": "One link per investor, client or sponsor, and who to follow up with.",
+      "skills": [
+        "pitch-deck-link",
+        "proposal-link",
+        "who-read-it"
+      ]
+    },
+    {
+      "title": "Read",
+      "description": "Open a link someone shared with you.",
+      "skills": [
+        "read-shared-link"
+      ]
+    },
+    {
+      "title": "Growth",
+      "description": "Playbooks for launching a product.",
+      "skills": [
+        "ai-search-playbook"
+      ]
+    }
+  ]
+}
