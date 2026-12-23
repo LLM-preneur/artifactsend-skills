@@ -1,5 +1,7 @@
 # LLM-preneur skills
 
+[![skills.sh](https://skills.sh/b/llm-preneur/skills)](https://skills.sh/llm-preneur/skills)
+
 Agent skills, Claude Code plugins and MCP servers for the apps [Vela Partners](https://vela.partners) builds. Each app has its own MCP server on its own domain. This repo is where agents install them.
 
 ```bash
@@ -22,6 +24,10 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 
 | Skill | Use it when |
 | --- | --- |
+| [html-to-link](skills/html-to-link/) | an HTML page, report, dashboard or Claude artifact should become a link anyone can open |
+| [pitch-deck-link](skills/pitch-deck-link/) | a deck goes to investors, one link each, and the founder wants to know who read which slides |
+| [proposal-link](skills/proposal-link/) | a proposal, media kit or sponsorship prospectus goes to clients or sponsors |
+| [who-read-it](skills/who-read-it/) | the user asks who opened a link, what they read and who to follow up with |
 | [share-with-tracking](skills/share-with-tracking/) | a deck, document, HTML page, dashboard, video or artifact is ready to send, and the user wants to know who read it |
 | [data-room](skills/data-room/) | several documents behind one link, with folders, an NDA and watermarks |
 | [read-shared-link](skills/read-shared-link/) | someone sent you an artifactsend.com link |
