@@ -29,6 +29,16 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [series-a-data-room](skills/series-a-data-room/) | a priced round goes into due diligence: nine folders, checks that delay a close, access by firm |
 | [vc-data-room](skills/vc-data-room/) | a venture capital fund raises from limited partners: a Start here guide, prior fund folders, performance sheets, access by LP |
 | [business-proposal](skills/business-proposal/) | a proposal has to be written for a client and followed up on what they read |
+| [media-kit](skills/media-kit/) | a newsletter, podcast, creator or publication sells sponsorships: the kit, one link per sponsor, who read the rates |
+| [press-kit](skills/press-kit/) | a company or an artist needs a press kit (EPK) journalists can use on deadline, open, with every file downloadable |
+| [sponsorship-deck](skills/sponsorship-deck/) | an event, community, team or nonprofit looks for sponsors: tiers in one table, one link per prospect |
+| [sales-deck](skills/sales-deck/) | a seller needs a deck for one account that the champion can forward, and wants to see the buying group form |
+| [one-pager](skills/one-pager/) | one page for one reader: investor one-pager, product sell sheet, company overview, property flyer, case for support |
+| [investor-update](skills/investor-update/) | a founder or fund manager writes the monthly or quarterly update and wants to know which investors read it |
+| [board-deck](skills/board-deck/) | a company or nonprofit board meets: the pre-read pack as a private room, and who read it before the meeting |
+| [confidential-information-memorandum](skills/confidential-information-memorandum/) | a business or property is for sale: a blind teaser, the memorandum behind an NDA, buyers approved one at a time |
+| [share-under-nda](skills/share-under-nda/) | a confidential file should open only after the reader proves their email and accepts an NDA |
+| [portfolio](skills/portfolio/) | a designer, developer, writer or freelancer applies for a job or pitches a client with three to five case studies |
 | [html-to-link](skills/html-to-link/) | an HTML page, report, dashboard or Claude artifact should become a link anyone can open |
 | [pitch-deck-link](skills/pitch-deck-link/) | a deck goes to investors, one link each, and the founder wants to know who read which slides |
 | [proposal-link](skills/proposal-link/) | a proposal, media kit or sponsorship prospectus goes to clients or sponsors |
