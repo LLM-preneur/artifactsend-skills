@@ -3,6 +3,22 @@
   "notGrouped": "bottom",
   "groupings": [
     {
+      "title": "Raise money",
+      "description": "Write the deck, build the data room, and see which investors read what.",
+      "skills": [
+        "pitch-deck",
+        "seed-data-room",
+        "series-a-data-room"
+      ]
+    },
+    {
+      "title": "Win clients",
+      "description": "Write the proposal and follow up on what the client read.",
+      "skills": [
+        "business-proposal"
+      ]
+    },
+    {
       "title": "Publish and share",
       "description": "Turn a file or page into a link people can open.",
       "skills": [

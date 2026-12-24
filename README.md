@@ -24,6 +24,10 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 
 | Skill | Use it when |
 | --- | --- |
+| [pitch-deck](skills/pitch-deck/) | a founder needs an investor deck written, sent one link per investor, and read back slide by slide |
+| [seed-data-room](skills/seed-data-room/) | a pre-seed or seed raise needs a data room: folders, a gap report, first-look and diligence stages |
+| [series-a-data-room](skills/series-a-data-room/) | a priced round goes into due diligence: nine folders, checks that delay a close, access by firm |
+| [business-proposal](skills/business-proposal/) | a proposal has to be written for a client and followed up on what they read |
 | [html-to-link](skills/html-to-link/) | an HTML page, report, dashboard or Claude artifact should become a link anyone can open |
 | [pitch-deck-link](skills/pitch-deck-link/) | a deck goes to investors, one link each, and the founder wants to know who read which slides |
 | [proposal-link](skills/proposal-link/) | a proposal, media kit or sponsorship prospectus goes to clients or sponsors |
