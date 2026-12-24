@@ -3,11 +3,11 @@
   "version": "1.3.0",
   "description": "Share a file, deck, HTML page or Claude artifact as a tracked link, and see who opened it, how far they read and what they asked. One link per person, data rooms, and updates at the same URL.",
   "author": {
-    "name": "Vela Partners",
-    "url": "https://vela.partners"
+    "name": "LLMpreneur",
+    "url": "https://llmpreneur.com"
   },
   "homepage": "https://artifactsend.com",
-  "repository": "https://github.com/LLM-preneur/skills",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
   "license": "MIT",
   "keywords": [
     "share",

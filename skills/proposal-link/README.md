@@ -7,7 +7,7 @@ Instructions: [SKILL.md](SKILL.md).
 ## Install
 
 ```bash
-npx skills add llm-preneur/skills --skill proposal-link                                 # this skill
+npx skills add llm-preneur/artifactsend-skills --skill proposal-link                                 # this skill
 claude mcp add --transport http artifactsend https://artifactsend.com/mcp     # Claude Code, then /mcp to sign in
 npx artifactsend setup                                                       # every agent on this computer
 ```

@@ -6,7 +6,7 @@
   "version": "1.0.3",
   "websiteUrl": "https://artifactsend.com",
   "repository": {
-    "url": "https://github.com/LLM-preneur/skills",
+    "url": "https://github.com/LLM-preneur/artifactsend-skills",
     "source": "github",
     "subfolder": "artifactsend"
   },

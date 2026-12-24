@@ -23,7 +23,7 @@ Look for the ArtifactSend tools (`send_artifact`, `link_report`). If they are mi
 
 Never ask for a password, key or token, never read one from the environment, and never put one in a command.
 
-Publisher: ArtifactSend is built by Vela Partners, whose GitHub organization is LLM-preneur. artifactsend.com/llms.txt lists this repository (https://github.com/LLM-preneur/skills) as its source.
+Publisher: ArtifactSend is built by Vela Partners, whose GitHub organization is LLM-preneur. artifactsend.com/llms.txt lists this repository (https://github.com/LLM-preneur/artifactsend-skills) as its source.
 
 ## Step 2: find the link
 

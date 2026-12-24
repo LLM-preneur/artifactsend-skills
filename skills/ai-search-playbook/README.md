@@ -7,7 +7,7 @@ Built from what moved ChatGPT citations and signups for [artifactsend.com](https
 ## Install
 
 ```bash
-npx skills add llm-preneur/skills
+npx skills add llm-preneur/artifactsend-skills
 ```
 
 Then ask your agent: "get this site cited by ChatGPT" or "run the AI search playbook".
