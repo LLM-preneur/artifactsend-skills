@@ -7,12 +7,12 @@ Instructions: [SKILL.md](SKILL.md).
 ## Install
 
 ```bash
-npx skills add llm-preneur/skills                                            # the skills
+npx skills add llm-preneur/artifactsend-skills                                            # the skills
 claude mcp add --transport http artifactsend https://artifactsend.com/mcp     # Claude Code, then /mcp to sign in
 npx artifactsend setup                                                       # every agent on this computer
 ```
 
-In Claude Code you can also run `/plugin marketplace add LLM-preneur/skills`, then `/plugin install artifactsend@llm-preneur`. MCP endpoint: `https://artifactsend.com/mcp` (Streamable HTTP, OAuth).
+In Claude Code you can also run `/plugin marketplace add LLM-preneur/artifactsend-skills`, then `/plugin install artifactsend@llm-preneur`. MCP endpoint: `https://artifactsend.com/mcp` (Streamable HTTP, OAuth).
 
 ## Questions
 

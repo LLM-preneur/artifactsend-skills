@@ -37,11 +37,11 @@
   "homepage": "https://artifactsend.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/LLM-preneur/skills.git",
+    "url": "git+https://github.com/LLM-preneur/artifactsend-skills.git",
     "directory": "artifactsend"
   },
   "bugs": {
-    "url": "https://github.com/LLM-preneur/skills/issues"
+    "url": "https://github.com/LLM-preneur/artifactsend-skills/issues"
   },
   "author": "Vela Partners (https://vela.partners)",
   "license": "MIT"

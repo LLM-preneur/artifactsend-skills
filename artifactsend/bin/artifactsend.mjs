@@ -11,7 +11,7 @@ const ORIGIN = (process.env.ARTIFACTSEND_URL || 'https://artifactsend.com').repl
 const MCP = ORIGIN + '/mcp';
 // Pages people open from the CLI's own output carry a source tag. Config the CLI writes keeps the bare MCP URL.
 const TOKENS = ORIGIN + '/app/settings?utm_source=npm&utm_medium=cli&utm_campaign=setup';
-const SKILLS = 'LLM-preneur/skills';
+const SKILLS = 'LLM-preneur/artifactsend-skills';
 const VERSION = '1.0.1';
 const [cmd, ...rest] = process.argv.slice(2);
 

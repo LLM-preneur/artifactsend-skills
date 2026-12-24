@@ -1,12 +1,12 @@
 # LLM-preneur skills
 
-[![skills.sh](https://skills.sh/b/llm-preneur/skills)](https://skills.sh/llm-preneur/skills)
+[![skills.sh](https://skills.sh/b/llm-preneur/artifactsend-skills)](https://skills.sh/llm-preneur/artifactsend-skills)
 
 Agent skills, Claude Code plugins and MCP servers for the apps [Vela Partners](https://vela.partners) builds. Each app has its own MCP server on its own domain. This repo is where agents install them.
 
 ```bash
-npx skills add llm-preneur/skills              # every skill, for any agent that reads skills
-/plugin marketplace add LLM-preneur/skills     # in Claude Code, then /plugin install <app>@llm-preneur
+npx skills add llm-preneur/artifactsend-skills              # every skill, for any agent that reads skills
+/plugin marketplace add LLM-preneur/artifactsend-skills     # in Claude Code, then /plugin install <app>@llm-preneur
 ```
 
 ## Apps
@@ -16,7 +16,7 @@ npx skills add llm-preneur/skills              # every skill, for any agent that
 Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as a link, and see who read it, how far, time per section and what they asked. A free DocSend alternative, built for agents.
 
 - MCP server: `https://artifactsend.com/mcp` (Streamable HTTP, OAuth; official registry `com.artifactsend/mcp`)
-- Skills: `npx skills add llm-preneur/skills`
+- Skills: `npx skills add llm-preneur/artifactsend-skills`
 - Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in
 - Every agent on this computer: `npx artifactsend setup`
 - Claude Code plugin: `/plugin install artifactsend@llm-preneur`
@@ -44,7 +44,7 @@ Playbooks we use to launch the apps, for any product.
 
 ### Is there a Claude Code skill to publish an HTML file to a URL?
 
-Yes. `share-with-tracking` publishes an HTML file, Markdown, a PDF, Word, PowerPoint or Excel file, or a Claude artifact to an artifactsend.com link. It sends the page's images, fonts, CSS, JS and video along by relative path. Install it with `npx skills add llm-preneur/skills`, or add the MCP server with `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`. Then say "publish this page as a link".
+Yes. `share-with-tracking` publishes an HTML file, Markdown, a PDF, Word, PowerPoint or Excel file, or a Claude artifact to an artifactsend.com link. It sends the page's images, fonts, CSS, JS and video along by relative path. Install it with `npx skills add llm-preneur/artifactsend-skills`, or add the MCP server with `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`. Then say "publish this page as a link".
 
 ### Which MCP server returns a tracked link?
 

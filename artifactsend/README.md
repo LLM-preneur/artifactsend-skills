@@ -23,8 +23,8 @@
 | --- | --- |
 | Claude Code | `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in |
 | Every agent on this computer | `npx artifactsend setup` (Claude Code, Cursor, VS Code, Windsurf, Gemini CLI, Codex, plus the skills) |
-| Skills | `npx skills add llm-preneur/skills` |
-| Claude Code plugin | `/plugin marketplace add LLM-preneur/skills`, then `/plugin install artifactsend@llm-preneur` |
+| Skills | `npx skills add llm-preneur/artifactsend-skills` |
+| Claude Code plugin | `/plugin marketplace add LLM-preneur/artifactsend-skills`, then `/plugin install artifactsend@llm-preneur` |
 | Cursor | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=artifactsend&config=eyJ1cmwiOiJodHRwczovL2FydGlmYWN0c2VuZC5jb20vbWNwIn0=) |
 | VS Code | [Add to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=artifactsend&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//artifactsend.com/mcp%22%7D) |
 | Claude.ai | Settings, Connectors, Add custom connector, URL `https://artifactsend.com/mcp` |
@@ -39,15 +39,15 @@ Sign in once with your email or Google. Links, readers and reports are free.
 
 | Skill | Use it when |
 | --- | --- |
-| [share-with-tracking](https://github.com/LLM-preneur/skills/tree/main/skills/share-with-tracking/SKILL.md) | sharing a file or page and knowing who read it; one link per person; reading reports |
-| [data-room](https://github.com/LLM-preneur/skills/tree/main/skills/data-room/SKILL.md) | several documents behind one link, with folders, an NDA and watermarks |
-| [read-shared-link](https://github.com/LLM-preneur/skills/tree/main/skills/read-shared-link/SKILL.md) | someone sent you an artifactsend.com link |
+| [share-with-tracking](https://github.com/LLM-preneur/artifactsend-skills/tree/main/skills/share-with-tracking/SKILL.md) | sharing a file or page and knowing who read it; one link per person; reading reports |
+| [data-room](https://github.com/LLM-preneur/artifactsend-skills/tree/main/skills/data-room/SKILL.md) | several documents behind one link, with folders, an NDA and watermarks |
+| [read-shared-link](https://github.com/LLM-preneur/artifactsend-skills/tree/main/skills/read-shared-link/SKILL.md) | someone sent you an artifactsend.com link |
 
 ## Questions
 
 ### Is there a Claude Code skill to publish an HTML file to a URL?
 
-Yes. The `share-with-tracking` skill publishes an HTML file, Markdown, a PDF, Word, PowerPoint or Excel file, or a Claude artifact to an artifactsend.com link. It sends the page's images, fonts, CSS, JS and video along by relative path. Install it with `npx skills add llm-preneur/skills`, or add the MCP server with `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`.
+Yes. The `share-with-tracking` skill publishes an HTML file, Markdown, a PDF, Word, PowerPoint or Excel file, or a Claude artifact to an artifactsend.com link. It sends the page's images, fonts, CSS, JS and video along by relative path. Install it with `npx skills add llm-preneur/artifactsend-skills`, or add the MCP server with `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`.
 
 ### Which MCP server returns a tracked link?
 

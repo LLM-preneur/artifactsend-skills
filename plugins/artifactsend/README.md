@@ -19,10 +19,10 @@ No hooks, commands, agents or local scripts.
 1. Install the plugin. In Claude Code:
 
    ```
-   /plugin install artifactsend --marketplace LLM-preneur/skills
+   /plugin install artifactsend --marketplace LLM-preneur/artifactsend-skills
    ```
 
-   Or `/plugin marketplace add LLM-preneur/skills`, then `/plugin install artifactsend@llm-preneur`.
+   Or `/plugin marketplace add LLM-preneur/artifactsend-skills`, then `/plugin install artifactsend@llm-preneur`.
 2. Run `/mcp`, choose `artifactsend`, and sign in with your email or Google. No API key or password is typed in chat.
 
 ## What it sends and where
@@ -39,7 +39,7 @@ No hooks, commands, agents or local scripts.
 - Privacy policy: https://artifactsend.com/privacy
 - Terms: https://artifactsend.com/terms
 - Support: hello@artifactsend.com
-- Source: https://github.com/LLM-preneur/skills
+- Source: https://github.com/LLM-preneur/artifactsend-skills
 
 ## License
 
