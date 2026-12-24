@@ -4,19 +4,47 @@
   "groupings": [
     {
       "title": "Raise money",
-      "description": "Write the deck, build the data room for a startup round or a fund, and see which investors read what.",
+      "description": "Write the deck, the one-pager and the investor update, build the data room for a startup round or a fund, and see which investors read what.",
       "skills": [
         "pitch-deck",
         "seed-data-room",
         "series-a-data-room",
-        "vc-data-room"
+        "vc-data-room",
+        "investor-update",
+        "one-pager"
       ]
     },
     {
       "title": "Win clients",
-      "description": "Write the proposal and follow up on what the client read.",
+      "description": "Write the proposal, the sales deck or the portfolio, and follow up on what the client read.",
       "skills": [
-        "business-proposal"
+        "business-proposal",
+        "sales-deck",
+        "portfolio"
+      ]
+    },
+    {
+      "title": "Sell sponsorships and get press",
+      "description": "A media kit, a sponsorship deck or a press kit, one link per sponsor or outlet.",
+      "skills": [
+        "media-kit",
+        "sponsorship-deck",
+        "press-kit"
+      ]
+    },
+    {
+      "title": "Sell a business or a property",
+      "description": "A blind teaser, the memorandum behind an NDA, and which buyers read the financials.",
+      "skills": [
+        "confidential-information-memorandum",
+        "share-under-nda"
+      ]
+    },
+    {
+      "title": "Run the board",
+      "description": "The board pack as a private room, and who read it before the meeting.",
+      "skills": [
+        "board-deck"
       ]
     },
     {
