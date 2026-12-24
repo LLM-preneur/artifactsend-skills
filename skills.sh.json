@@ -58,8 +58,9 @@
     },
     {
       "title": "Sell a business or a property",
-      "description": "A blind teaser, the memorandum behind an NDA, and which buyers read the financials.",
+      "description": "A VDR for due diligence, a blind teaser, the memorandum behind an NDA, and which buyers read the financials.",
       "skills": [
+        "vdr",
         "confidential-information-memorandum",
         "share-under-nda"
       ]

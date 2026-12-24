@@ -24,6 +24,7 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 
 | Skill | Use it when |
 | --- | --- |
+| [vdr](skills/vdr/) | a deal needs a VDR (virtual data room): M&A, due diligence, financing or property; numbered index, staged access per bidder, Q&A log |
 | [pitch-deck](skills/pitch-deck/) | a founder needs an investor deck written, sent one link per investor, and read back slide by slide |
 | [seed-data-room](skills/seed-data-room/) | a pre-seed or seed raise needs a data room: folders, a gap report, first-look and diligence stages |
 | [series-a-data-room](skills/series-a-data-room/) | a priced round goes into due diligence: nine folders, checks that delay a close, access by firm |
