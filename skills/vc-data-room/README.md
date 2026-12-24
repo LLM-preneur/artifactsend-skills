@@ -1,13 +1,13 @@
-# fund-data-room
+# vc-data-room
 
-An agent skill that builds the due diligence data room a venture or private equity manager shows to limited partners. It lays out the room, writes the Start here guide, reports what is missing, and shares it on ArtifactSend with verified access and folder rules per LP. By [ArtifactSend](https://artifactsend.com/?utm_source=skill&utm_medium=github&utm_campaign=fund-data-room).
+An agent skill that builds the due diligence data room a venture or private equity manager shows to limited partners. It lays out the room, writes the Start here guide, reports what is missing, and shares it on ArtifactSend with verified access and folder rules per LP. By [ArtifactSend](https://artifactsend.com/?utm_source=skill&utm_medium=github&utm_campaign=vc-data-room).
 
 Use it when raising a new fund. The layout and document sections are in [references/structure.md](references/structure.md). Instructions: [SKILL.md](SKILL.md).
 
 ## Install
 
 ```bash
-npx skills add llm-preneur/artifactsend-skills --skill fund-data-room                     # this skill
+npx skills add llm-preneur/artifactsend-skills --skill vc-data-room                     # this skill
 claude mcp add --transport http artifactsend https://artifactsend.com/mcp     # Claude Code, then /mcp to sign in
 npx artifactsend setup                                                       # every agent on this computer
 ```
@@ -32,4 +32,4 @@ Yes. `update_room` takes `rules` per email or firm domain, so a first conversati
 
 Rooms, readers and reports are free and unlimited. The agreement, watermark and allow lists need Pro.
 
-More: [pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=fund-data-room), [for agents](https://artifactsend.com/agents?utm_source=skill&utm_medium=github&utm_campaign=fund-data-room).
+More: [pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=vc-data-room), [for agents](https://artifactsend.com/agents?utm_source=skill&utm_medium=github&utm_campaign=vc-data-room).

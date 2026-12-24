@@ -111,4 +111,4 @@ Example: `{"who": "@leadfund.com", "folders": ["none", "01 Overview", "02 Metric
 
 Rooms, readers and reports are free and unlimited. The agreement, watermark and allow lists need Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=series-a-data-room
 
-Earlier stage? Use `seed-data-room`. It is a third of the size.
+Earlier stage? Use `seed-data-room`. It is a third of the size. A venture fund raising from limited partners uses `vc-data-room`.

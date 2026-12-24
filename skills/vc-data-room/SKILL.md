@@ -1,9 +1,9 @@
 ---
-name: fund-data-room
-description: "Build the due diligence data room a venture or private equity fund manager shows to limited partners when raising a new fund: a Start here guide that answers the diligence questions in one read, the deck, a one-pager and the due diligence questionnaire at the top, one folder per prior fund with every investor update, annual report and investment memo, and a performance sheet per fund. Reports what is missing, then shares it as one link with verified access, an NDA, a watermark and a report of which LP read what. Use when the user says fund data room, LP data room, Fund II or Fund III data room, LP due diligence, DDQ, fundraising from limited partners, emerging manager data room, family office or fund of funds diligence, or track record documents. Also works share-only when the files are organized. Built on ArtifactSend."
+name: vc-data-room
+description: "Build the due diligence data room a venture or private equity fund manager shows to limited partners when raising a new fund: a Start here guide that answers the diligence questions in one read, the deck, a one-pager and the due diligence questionnaire at the top, one folder per prior fund with every investor update, annual report and investment memo, and a performance sheet per fund. Reports what is missing, then shares it as one link with verified access, an NDA, a watermark and a report of which LP read what. Use when the user says VC data room, venture fund data room, fund data room, LP data room, Fund II or Fund III data room, LP due diligence, DDQ, fundraising from limited partners, emerging manager data room, family office or fund of funds diligence, or track record documents. Also works share-only when the files are organized. Built on ArtifactSend."
 ---
 
-# Fund data room (ArtifactSend)
+# VC data room (ArtifactSend)
 
 A limited partner decides on a manager, not on a deal. They want to see three things: what the manager said they would do, what they did, and how they reported it along the way. A fund data room is the evidence for all three. The best ones can be read in one sitting from a single guide page, with every claim one click from the document behind it.
 
@@ -112,6 +112,6 @@ Example: `{"who": "@pensionfund.org", "folders": ["none", "Fund I", "Fund II", "
 
 ## Price
 
-Rooms, readers and reports are free and unlimited. The agreement, watermark and allow lists need Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=fund-data-room
+Rooms, readers and reports are free and unlimited. The agreement, watermark and allow lists need Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=vc-data-room
 
 A company raising from investors uses `seed-data-room` or `series-a-data-room` from this repository.

@@ -109,4 +109,4 @@ When a document changes, send the new file with `send_artifact` and `link` set t
 
 Rooms, readers and reports are free and unlimited. The agreement and the watermark need Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=seed-data-room
 
-Raising a Series A? Use the `series-a-data-room` skill from this repository: the list is longer and the diligence is deeper.
+Raising a Series A? Use the `series-a-data-room` skill from this repository: the list is longer and the diligence is deeper. A venture fund raising from limited partners uses `vc-data-room`.
