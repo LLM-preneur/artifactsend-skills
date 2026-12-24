@@ -39,6 +39,18 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [confidential-information-memorandum](skills/confidential-information-memorandum/) | a business or property is for sale: a blind teaser, the memorandum behind an NDA, buyers approved one at a time |
 | [share-under-nda](skills/share-under-nda/) | a confidential file should open only after the reader proves their email and accepts an NDA |
 | [portfolio](skills/portfolio/) | a designer, developer, writer or freelancer applies for a job or pitches a client with three to five case studies |
+| [digital-sales-room](skills/digital-sales-room/) | a deal has five or more people on the buying side: one room with proposal, demo, security and legal documents and a mutual action plan |
+| [rfp-response](skills/rfp-response/) | an RFP, tender or security questionnaire arrives: requirements extracted, bid or no bid, answers in the buyer's numbering, a compliance matrix |
+| [price-quote](skills/price-quote/) | a contractor, freelancer, wholesaler or service business sends a quote or estimate and wants to know when the customer looks at it |
+| [statement-of-work](skills/statement-of-work/) | a project needs a statement or scope of work with acceptance tests and a written out-of-scope list, read by every approver |
+| [business-case](skills/business-case/) | a champion or employee needs finance to approve a purchase: cost of doing nothing, options, three-year costs and benefits, payback |
+| [quarterly-business-review](skills/quarterly-business-review/) | a customer success manager or agency prepares a QBR around the customer's goals and wants it read before the meeting |
+| [lead-magnet](skills/lead-magnet/) | a marketer needs a checklist, template, calculator or guide behind an email door, and wants to know which leads read it |
+| [white-paper](skills/white-paper/) | a B2B team writes a white paper or research report and wants to see which companies read which sections |
+| [case-study](skills/case-study/) | a customer win becomes a case study: interview questions, the customer's approval, one link per prospect |
+| [brand-guidelines](skills/brand-guidelines/) | agencies, freelancers and partners need the brand rules and logo files at one address that is always current |
+| [marketing-plan](skills/marketing-plan/) | a marketing plan, launch plan or budget goes to leadership for approval |
+| [creative-brief](skills/creative-brief/) | an agency, designer, writer or video team needs a one-page brief, and the brief owner wants to know they read it |
 | [html-to-link](skills/html-to-link/) | an HTML page, report, dashboard or Claude artifact should become a link anyone can open |
 | [pitch-deck-link](skills/pitch-deck-link/) | a deck goes to investors, one link each, and the founder wants to know who read which slides |
 | [proposal-link](skills/proposal-link/) | a proposal, media kit or sponsorship prospectus goes to clients or sponsors |
