@@ -3,20 +3,21 @@
 Stage: **F** = first look (firms still deciding), **D** = diligence (after a term sheet).
 Reviewer: **P** partners, **Fin** finance team, **L** lawyers.
 
-## 00 Index
+## Top of the room (no folder)
 
 | Document | Stage | Notes |
 |---|---|---|
-| 00.1 Index | F | Every document, one line, its date. When the lead sent a request list, the line number each document answers. |
+| Start here | F | The guide: the round, the business, metrics in one view, team and governance, plan against actuals, operations, key risks, and what is in each folder. When the lead sent a request list, the line number each document answers. |
+| Pitch deck | F | The version presented at the partner meeting. |
+| Investment memo | F | Two to four pages: the problem, the product, traction, the market, the plan for the round. |
 
 ## 01 Overview (P)
 
 | Document | Stage | What the reviewer checks |
 |---|---|---|
-| 01.1 Pitch deck | F | The version presented at the partner meeting. |
-| 01.2 Investment memo | F | Two to four pages: the problem, the product, traction, the market, the plan for the round. |
-| 01.3 Product demo and roadmap | F | Recording or link, and the next four quarters. |
-| 01.4 Market and competitors | F | Bottom-up market size with sources. Competitor table with pricing and positioning. Win and loss reasons. |
+| 01.1 Product demo and roadmap | F | Recording or link, and the next four quarters. |
+| 01.2 Market and competitors | F | Bottom-up market size with sources. Competitor table with pricing and positioning. Win and loss reasons. |
+| 01.3 Investor updates | F | Every update sent since the last round, in date order, one title pattern. Highlights and lowlights both. |
 
 ## 02 Metrics (P, Fin)
 

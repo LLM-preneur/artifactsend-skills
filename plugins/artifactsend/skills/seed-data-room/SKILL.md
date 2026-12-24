@@ -41,9 +41,21 @@ Check these every time. They are what slows a seed round after the yes:
 
 Do not invent a document, a number or a signature. A missing item is listed as missing. Offer to draft only the items that are writing work: the one-page summary, the use of funds, the competitor table, the document index. Legal documents come from the company's lawyer.
 
-## Step 3: name and order
+## Step 3: name, order and the Start here page
 
-Rename copies, never the originals. Use `NN.N Title (Mon YYYY).ext`, for example `03.1 Cap table (Dec 2026).xlsx`. Numbers keep the order fixed for every reader. Write a one-page index (Markdown) that lists every document with one line on what it is; it goes first in the room.
+Rename copies, never the originals. Use `NN.N Title (Mon YYYY).ext`, for example `03.1 Cap table (Dec 2026).xlsx`. Numbers keep the order fixed for every reader.
+
+Then write the **Start here** page. A list of files is not enough: the best rooms open with one page that a reader can finish in five minutes and that answers the first round of questions before they are asked. Write it as Markdown or HTML, from the documents only:
+
+1. **The round in one table**: company, what it does in one sentence, amount, instrument, terms, timing.
+2. **Why this company**: the three or four facts that carry the case, each with the document it comes from.
+3. **Traction**: the main metric over time, with dates.
+4. **Team**: each founder in one line.
+5. **Use of funds and milestones.**
+6. **Key risks**, written plainly. Investors trust founders who name them.
+7. **Documents**: each folder and what is in it.
+
+The Start here page, the deck and the one-page summary sit at the top of the room, in no folder. They are what most readers open.
 
 Show the user the final list by folder, with first look and diligence marked, and ask once before sending anything.
 
@@ -59,17 +71,17 @@ Never ask for a password, key or token.
 
 1. Send each document with `send_artifact`: the file as `document` (`name` with its extension, and `base64`), Markdown as `markdown`, with its numbered `title`. For a file too large to pass in a call, use `start_upload` and run the command it returns.
 2. Call `make_data_room` with `name` (for example "Acme seed round"), `links` (every link from step 1), and `access: "verified"` so each reader proves their email.
-3. Call `update_room` to make the folders (`new_folders`) and put each document in its folder (`move`).
+3. Call `update_room` to make the folders (`new_folders`) and put each document in its folder (`move`). Leave the Start here page, the deck and the one-page summary in no folder.
 4. Ask whether the user wants an agreement and a watermark. Both need the Pro plan. If yes, set `nda` to the text their lawyer approved and `watermark: true`. Do not write NDA terms yourself; many seed investors will not sign one, so say that it is optional.
 
 ## Step 5: open it in two stages
 
 This is the part a shared drive cannot do. One room, two sets of readers:
 
-- **First look**: folders 01, 02 and the summary files. Every investor in the process sees these.
+- **First look**: the top-level documents (`"none"` in a rule) and folders 01 and 02. Every investor in the process sees these.
 - **Diligence**: folders 03 to 07. Only investors who gave a term sheet, and their lawyers.
 
-Set it with `update_room` and `rules`: one rule per investor email or firm domain, listing the folders they see. Example: `{"who": "@firstfund.com", "folders": ["01 Overview", "02 Traction"]}`. When a firm moves to diligence, replace its rule with all folders. Rules make the door verified readers only.
+Set it with `update_room` and `rules`: one rule per investor email or firm domain, listing the folders they see. Example: `{"who": "@firstfund.com", "folders": ["none", "01 Overview", "02 Traction"]}`. When a firm moves to diligence, replace its rule with all folders. Rules make the door verified readers only.
 
 Give the user the room link and a short table: who sees which folders. The user sends the link themselves. Never email an investor on the user's behalf.
 

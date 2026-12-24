@@ -4,11 +4,12 @@
   "groupings": [
     {
       "title": "Raise money",
-      "description": "Write the deck, build the data room, and see which investors read what.",
+      "description": "Write the deck, build the data room for a startup round or a fund, and see which investors read what.",
       "skills": [
         "pitch-deck",
         "seed-data-room",
-        "series-a-data-room"
+        "series-a-data-room",
+        "fund-data-room"
       ]
     },
     {

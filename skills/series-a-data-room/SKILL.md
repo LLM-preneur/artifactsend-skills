@@ -42,6 +42,7 @@ Run these checks every time. Each one has delayed a close:
 - **IP is owned.** A signed invention assignment for every founder, employee and contractor who built the product, including people who left. List anyone without one by role.
 - **Revenue is real revenue.** The ARR or revenue figure in the deck can be rebuilt from the customer-level file. Report the deck figure, the rebuilt figure and the difference.
 - **Metrics have definitions.** Churn, net revenue retention, CAC and payback each have a written definition, and the same one is used in the deck, the model and the board decks.
+- **The reporting series is complete.** List every board meeting and every investor update since the last round and mark each as present or missing. A missing quarter is the first thing a reviewer asks about.
 - **Board decks agree with the pitch.** Compare the last four board decks with the deck. List every number that differs. Investors read these to see what the company told its own board.
 - **Customer concentration is stated.** Share of revenue from the top customer and the top five.
 - **Contracts with traps are flagged.** Change of control, exclusivity, most favored customer pricing, unusual termination rights, uncapped liability.
@@ -50,9 +51,22 @@ Run these checks every time. Each one has delayed a close:
 
 Do not invent a document, a figure or a signature, and do not smooth over a mismatch. Report it with both values. Offer to draft only the writing work: the index, the metrics definitions page, the contract summary table, the concentration table. Legal and tax documents come from the company's lawyer and accountant.
 
-## Step 4: name, order, index
+## Step 4: name, order and the Start here guide
 
-Rename copies, never originals: `NN.N Title (Mon YYYY).ext`. Write the index (Markdown): every document, one line on what it is, its date, and for a request list, the lead's line number it answers. Show the user the full list by folder and ask once before sending anything.
+Rename copies, never originals: `NN.N Title (Mon YYYY).ext`. Recurring documents share one title pattern so a long list can be scanned: `Company: Q3 2026 board deck`, `Company: Sep 2026 investor update`.
+
+Then write the **Start here** guide. In the best rooms this page does the first week of diligence for the reader: it can be read alone, and every claim in it names the document behind it. Write it as Markdown or HTML, from the documents only:
+
+1. **The round in one table**: amount, lead, terms, timing, use of funds.
+2. **The business**: what it sells, to whom, how it makes money.
+3. **Metrics in one view**: revenue, growth, retention, unit economics, each with its date and definition, each pointing to its file in folder 02.
+4. **Team and governance**: leadership, board, who decides what.
+5. **What changed since the last round**: plan against actuals, in a table.
+6. **Operations**: finance and reporting cadence, security, key suppliers.
+7. **Key risks**, written plainly, with what the company is doing about each.
+8. **Documents**: each folder and what is in it. For a request list, the lead's line number each document answers.
+
+The guide, the deck and the investment memo sit at the top of the room, in no folder. Show the user the guide and the full list by folder, and ask once before sending anything.
 
 ## Step 5: build the room on ArtifactSend
 
@@ -66,19 +80,19 @@ Never ask for a password, key or token.
 
 1. Send each document with `send_artifact` (`document` with `name` and `base64`, or `markdown`), with its numbered `title`. Large files go through `start_upload`.
 2. `make_data_room`: `name` (for example "Acme Series A"), `links`, `access: "verified"`.
-3. `update_room`: `new_folders` for the nine folders, `move` to place each document.
+3. `update_room`: `new_folders` for the nine folders, `move` to place each document. Leave the Start here guide, the deck and the investment memo in no folder.
 4. Confidentiality, with the user's yes: `nda` set to the text their lawyer approved, `watermark: true`, and `watermark_text` such as "Confidential - Acme Series A". These need the Pro plan. Set `download_all: false` when the user does not want the room taken away as one ZIP.
 
 ## Step 6: access by firm and by role
 
 Set `rules` in `update_room`. One rule per firm domain or person:
 
-- **Partners at firms still deciding**: folders 01 to 03.
+- **Partners at firms still deciding**: the top-level documents (`"none"` in a rule) and folders 01 to 03.
 - **The lead after a term sheet**: every folder.
 - **The lead's lawyers**: 05 to 09, plus 04.
 - **A co-investor joining late**: the same folders as the lead, when the user says so.
 
-Example: `{"who": "@leadfund.com", "folders": ["01 Overview", "02 Metrics", "03 Financials"]}`. Show the user a table of who sees what, and confirm before applying. Rules replace the earlier rules, so send the full set each time. The user sends the room link themselves.
+Example: `{"who": "@leadfund.com", "folders": ["none", "01 Overview", "02 Metrics", "03 Financials"]}`. Show the user a table of who sees what, and confirm before applying. Rules replace the earlier rules, so send the full set each time. The user sends the room link themselves.
 
 ## Step 7: run diligence from the room
 

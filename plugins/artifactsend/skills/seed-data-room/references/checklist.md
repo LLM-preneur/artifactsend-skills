@@ -3,20 +3,21 @@
 Stage: **F** = first look (every investor in the process), **D** = diligence (after a term sheet).
 A pre-seed company without revenue skips folder 02 and says so in the index.
 
-## 00 Index
+## Top of the room (no folder)
 
 | Document | Stage | Notes |
 |---|---|---|
-| 00.1 Index | F | One page. Every document, one line each, and the date the room was last updated. |
+| Start here | F | One page: the round in one table, why this company, traction, team, use of funds, key risks, and what is in each folder. Dated. |
+| Pitch deck | F | The same version they saw in the meeting, or newer. Dated. |
+| One-page summary | F | What the company does, for whom, traction in three numbers, the round and its terms. |
 
 ## 01 Overview
 
 | Document | Stage | What an investor checks |
 |---|---|---|
-| 01.1 Pitch deck | F | The same version they saw in the meeting, or newer. Dated. |
-| 01.2 One-page summary | F | What the company does, for whom, traction in three numbers, the round and its terms. |
-| 01.3 Product demo | F | A short recording or a link. A web link goes in with `update_room` and `add_web_link`. |
-| 01.4 Market and competitors | F | Who else sells this, how the company differs, how the market size was worked out (bottom up). |
+| 01.1 Product demo | F | A short recording or a link. A web link goes in with `update_room` and `add_web_link`. |
+| 01.2 Market and competitors | F | Who else sells this, how the company differs, how the market size was worked out (bottom up). |
+| 01.3 Investor updates | F | Every update sent to existing investors or advisors, in date order, titled `Company: Mon YYYY investor update`. Good news and bad. A complete series shows how the founders report. |
 
 ## 02 Traction
 
