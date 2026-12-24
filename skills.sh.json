@@ -24,6 +24,30 @@
       ]
     },
     {
+      "title": "Sales teams",
+      "description": "A room for each deal, the RFP response, the quote, the statement of work, the business case and the quarterly review, with who on the customer side read what.",
+      "skills": [
+        "digital-sales-room",
+        "rfp-response",
+        "price-quote",
+        "statement-of-work",
+        "business-case",
+        "quarterly-business-review"
+      ]
+    },
+    {
+      "title": "Marketing teams",
+      "description": "Lead magnets and white papers behind an email door, case studies, brand guidelines, the marketing plan and the creative brief.",
+      "skills": [
+        "lead-magnet",
+        "white-paper",
+        "case-study",
+        "brand-guidelines",
+        "marketing-plan",
+        "creative-brief"
+      ]
+    },
+    {
       "title": "Sell sponsorships and get press",
       "description": "A media kit, a sponsorship deck or a press kit, one link per sponsor or outlet.",
       "skills": [
