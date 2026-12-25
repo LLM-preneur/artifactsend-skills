@@ -1,6 +1,6 @@
 {
   "name": "artifactsend",
-  "version": "1.6.1",
+  "version": "1.7.0",
   "description": "Share a file, deck, HTML page or Claude artifact as a tracked link, and see who opened it, how far they read and what they asked. One link per person, data rooms, and updates at the same URL.",
   "author": {
     "name": "LLMpreneur",

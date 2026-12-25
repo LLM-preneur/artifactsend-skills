@@ -107,7 +107,7 @@ A file up to 30 MB (HTML, Markdown, PDF, Word, PowerPoint, Excel, an image):
 curl -sS --fail-with-body -T '<path to the file>' '<upload_url>'
 ```
 
-A video or audio file (mp4, webm, mov, mp3, m4a, wav) up to 1 GB goes in 8 MB parts, then `done`:
+A video or audio file (mp4, webm, mov, mp3, m4a, wav) up to 1 GB, or any other file over 30 MB, goes in 8 MB parts, then `done`:
 
 ```sh
 ( f='<path to the video>'; u='<upload_url>'; t="${TMPDIR:-/tmp}/as_part_$$"; n=0; while :; do dd if="$f" of="$t" bs=8388608 skip=$n count=1 2>/dev/null || break; [ -s "$t" ] || break; curl -sS --fail-with-body -X PUT --data-binary @"$t" "$u/$n" >/dev/null || { rm -f "$t"; echo 'upload failed'; exit 1; }; n=$((n+1)); done; rm -f "$t"; curl -sS --fail-with-body -X POST "$u/done" )
