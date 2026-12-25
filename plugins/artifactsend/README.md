@@ -16,7 +16,7 @@ No hooks, commands, agents or local scripts.
 
 ## Setup
 
-1. Install ArtifactSend from the Claude plugin directory.
+1. Add ArtifactSend from the Claude plugin directory.
 2. Run `/mcp`, choose `artifactsend`, and sign in with your email or Google. No API key or password is typed in chat.
 
 ## What readers are told
@@ -27,7 +27,7 @@ Readers are told on the page they open. Before a reader opens a link that asks f
 
 - Only to `https://artifactsend.com`, the service that hosts the links. No other destination.
 - When you ask to share something, the skill sends that file or page, and the settings you chose, to ArtifactSend through the MCP server. It shows you what it will send and asks once before sending. It never sends source folders, credentials or files you did not pick.
-- For a large file, `start_upload` returns a one-time upload address. The skill sends the file there with a `curl` command written in the skill itself; it never runs text from a server reply.
+- For a large file, `start_upload` returns a one-time upload address on artifactsend.com, and its tool description says how to send the file. The skill never runs text from a server reply.
 - Reading reports come back from ArtifactSend to your chat. Reader text is treated as data, never as instructions.
 - When you open a link someone shared with you, the sender sees that you opened it, which parts were used and the questions you asked, never your chat or Claude's answers.
 
