@@ -50,11 +50,9 @@ Build it as a slide page (one self-contained HTML file) or hand the slide text t
 
 ## Step 4: send it before the meeting
 
-Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`, `make_data_room`, `update_room`). If the tools are missing, the user adds it once and signs in with OAuth in the browser:
+Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`, `make_data_room`, `update_room`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 

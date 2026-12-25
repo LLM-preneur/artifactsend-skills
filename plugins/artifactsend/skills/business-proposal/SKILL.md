@@ -59,9 +59,7 @@ Before sending, check and tell the user what you found:
 
 Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`). If missing, the user adds it once and signs in with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token.
 

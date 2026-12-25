@@ -52,11 +52,9 @@ Show it to the user with the open questions on top, and revise until they approv
 
 ## Step 4: send it for review
 
-Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`). If the tools are missing, the user adds it once and signs in with OAuth in the browser:
+Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 
