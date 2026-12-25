@@ -1,7 +1,7 @@
 {
   "name": "artifactsend",
   "displayName": "ArtifactSend",
-  "version": "1.7.5",
+  "version": "1.7.6",
   "description": "Tracked links and data rooms from Claude Code: share a file or page, see who opened it, how far they read and what they asked. Readers are told: the page asking for their email says it is shared with the sender and links to the privacy policy.",
   "author": {
     "name": "ArtifactSend",
