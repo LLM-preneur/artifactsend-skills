@@ -110,7 +110,13 @@ curl -sS --fail-with-body -T '<path to the file>' '<upload_url>'
 A video or audio file (mp4, webm, mov, mp3, m4a, wav) up to 1 GB, or any other file over 30 MB, goes in 8 MB parts, then `done`:
 
 ```sh
-( f='<path to the video>'; u='<upload_url>'; t="${TMPDIR:-/tmp}/as_part_$$"; n=0; while :; do dd if="$f" of="$t" bs=8388608 skip=$n count=1 2>/dev/null || break; [ -s "$t" ] || break; curl -sS --fail-with-body -X PUT --data-binary @"$t" "$u/$n" >/dev/null || { rm -f "$t"; echo 'upload failed'; exit 1; }; n=$((n+1)); done; rm -f "$t"; curl -sS --fail-with-body -X POST "$u/done" )
+( f='<path to the file>'; u='<upload_url>'; t="${TMPDIR:-/tmp}/as_part_$$"; n=0; ok=1
+  while dd if="$f" of="$t" bs=8388608 skip=$n count=1 2>/dev/null && [ -s "$t" ]; do
+    if ! curl -sS --fail-with-body -o /dev/null -X PUT --data-binary @"$t" "$u/$n"; then ok=0; break; fi
+    n=$((n+1))
+  done
+  rm -f "$t"
+  if [ $ok = 1 ]; then curl -sS --fail-with-body -X POST "$u/done"; else echo 'upload failed'; fi )
 ```
 
 Each prints the link and its settings as JSON. The address works once, for 15 minutes (an hour for a video).
