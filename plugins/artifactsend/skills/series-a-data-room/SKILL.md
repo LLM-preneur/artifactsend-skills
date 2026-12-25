@@ -72,9 +72,7 @@ The guide, the deck and the investment memo sit at the top of the room, in no fo
 
 Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`, `answer_room_question`). If missing, the user adds it once and signs in with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token.
 

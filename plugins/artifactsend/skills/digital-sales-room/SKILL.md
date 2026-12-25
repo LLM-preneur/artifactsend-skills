@@ -48,11 +48,9 @@ Show both to the user and revise until they approve them.
 
 ## Step 4: build the room
 
-Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`, `answer_room_question`). If the tools are missing, the user adds it once and signs in with OAuth in the browser:
+Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`, `answer_room_question`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 

@@ -63,9 +63,7 @@ Show the user the final list by folder, with first look and diligence marked, an
 
 Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`). If the tools are missing, ask the user to add it once. It signs in with OAuth in the browser:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: custom connector `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token.
 

@@ -15,11 +15,9 @@ This skill answers one question: who read what the user sent, and who should the
 
 ## Step 1: make sure the tools are there
 
-Look for the ArtifactSend tools (`send_artifact`, `link_report`). If they are missing, ask the user to add the MCP server once. It signs in with OAuth in the browser, so no key or token ever passes through the chat or a command:
+Look for the ArtifactSend tools (`send_artifact`, `link_report`). If they are missing, ask the user to sign in once. It uses OAuth in the browser, so no key or token ever passes through the chat or a command:
 
-- Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then run `/mcp` and choose artifactsend to sign in.
-- Codex, Cursor and other agents on this computer: `npx artifactsend setup`.
-- Claude.ai, ChatGPT or another app: add a custom connector with the URL `https://artifactsend.com/mcp`.
+- This plugin includes the ArtifactSend connector. Run `/mcp`, choose `artifactsend` and sign in.
 
 Never ask for a password, key or token, never read one from the environment, and never put one in a command.
 

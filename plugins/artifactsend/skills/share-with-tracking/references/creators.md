@@ -28,15 +28,14 @@ A built app (Vite, Next.js) that loads its assets from absolute paths like `/ass
 
 ## Slidev
 
-1. Install the exporter once in the deck's project: `npm i -D playwright-chromium`.
-2. `slidev export` writes `slides-export.pdf`. `slidev export --format pptx` makes a PowerPoint with each slide as an image, so its text is not selectable.
-3. `send_artifact` with the PDF (or PPTX) as `document`.
+1. `slidev export` writes `slides-export.pdf` (Slidev's documentation says what it needs installed). `slidev export --format pptx` makes a PowerPoint with each slide as an image, so its text is not selectable.
+2. `send_artifact` with the PDF (or PPTX) as `document`.
 
 Prefer the PDF, since its text stays selectable.
 
 ## Marp
 
-- PDF: `marp --pdf deck.md` (or `npx @marp-team/marp-cli@latest --pdf deck.md`), then `document`.
+- PDF: `marp --pdf deck.md`, then `document`.
 - PowerPoint: `marp --pptx deck.md`, then `document`.
 - HTML: `marp deck.md -o deck.html`, then `html`, with local images in `files`.
 
@@ -67,7 +66,7 @@ For several clients, one document and one `link_for_person` link per client.
 
 ## A video file on this computer (HyperFrames, a screen recording, a camera)
 
-1. HyperFrames: render the composition, `npx hyperframes render --output demo.mp4`. Without `--output` it writes to `renders/<project>_<date>_<time>.mp4`.
+1. HyperFrames: render the composition with HyperFrames' own render command, to an .mp4 file.
 2. `start_upload` with `file_name: "demo.mp4"` and the door settings. Take only the id at the end of its `upload_url`, then send the video with the parts command in SKILL.md ("A large file or a video on this computer"), with the real path and that id. It prints the link as JSON.
 
 Up to 1 GB, mp4, webm or mov. The reader gets a player; downloads stay off unless `downloads` is on.
@@ -78,7 +77,7 @@ Up to 1 GB, mp4, webm or mov. The reader gets a player; downloads stay off unles
 
 ## HyperFrames video as a page (small files only)
 
-1. Render the composition: `npx hyperframes render --output demo.mp4`. Without `--output` it writes to `renders/<project>_<date>_<time>.mp4`.
+1. Render the composition with HyperFrames' own render command, to an .mp4 file.
 2. Write a small page that plays it: `<video src="media/demo.mp4" controls playsinline style="width:100%"></video>`, with a heading for the title.
 3. `send_artifact` with that `html` and `files: [{ path: "media/demo.mp4", base64: "..." }]`.
 
