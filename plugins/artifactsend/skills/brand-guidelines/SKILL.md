@@ -43,7 +43,7 @@ Build it as one self-contained HTML page with a contents list down the side, col
 ## Step 3: prepare the files
 
 - Logo: full color, one color, reversed; SVG and PNG with a clear background; a square version for avatars.
-- Name files for a stranger: `acme-logo-full-color.svg`, `acme-logo-white.png`.
+- Name files for a stranger: the company, the asset and its variant (full color, white), so anyone knows it without opening it.
 - Fonts: do not share font files unless the license allows it. Link to where they are bought or downloaded.
 - Templates the user wants others to use: a slide master, a document template, social sizes.
 

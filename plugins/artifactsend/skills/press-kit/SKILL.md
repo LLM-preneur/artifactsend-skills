@@ -41,7 +41,7 @@ One page, written to be copied from. Use the section order in the reference. Rul
 
 - Logos: full color, one color and reversed; vector and PNG with a clear background.
 - Photos: portrait and landscape versions of each, high resolution and a web size, with the photographer's credit in the file name.
-- Name every file for a stranger: `acme-logo-dark.svg`, `dana-lee-portrait-credit-j-smith.jpg`.
+- Name every file for a stranger: the company, what it is and the variant (a dark logo, a portrait with its photo credit), so a journalist knows it without opening it.
 - Check that the user owns or has licensed every image and track. List anything unclear and leave it out.
 
 ## Step 4: share it open

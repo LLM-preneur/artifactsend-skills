@@ -12,8 +12,6 @@ One self-contained HTML page for a newsletter or publication media kit. Copy the
 <!-- Media kit template for anyone who sells placements: newsletters, podcasts, review and "best X" list sites.
      Replace every [bracket]. Change --brand to your color. One slide per 16:9 section; prints one slide per page.
      Share it as an ArtifactSend link: you see who opened it, which slide they stayed on, and buyers can ask it questions. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{--brand:#2b4bd8;--ink:#15171c;--muted:#5d6170;--line:#e3e1dc;--paper:#ffffff;--tint:#eef1fd;
   --display:"Bricolage Grotesque",Georgia,serif;--body:"Instrument Sans",system-ui,sans-serif}
