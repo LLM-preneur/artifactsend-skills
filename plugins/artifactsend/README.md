@@ -14,10 +14,9 @@ ArtifactSend turns a document, deck, HTML page, Markdown report, video or Claude
 
 No hooks, commands, agents or local scripts.
 
-## Setup
+## Signing in
 
-1. Add ArtifactSend from the Claude plugin directory.
-2. Run `/mcp`, choose `artifactsend`, and sign in with your email or Google. No API key or password is typed in chat.
+The `artifactsend` connector signs in with your email or Google, in the browser. No API key or password is typed in chat.
 
 ## What readers are told
 
