@@ -16,14 +16,12 @@ No hooks, commands, agents or local scripts.
 
 ## Setup
 
-1. Install the plugin. In Claude Code:
-
-   ```
-   /plugin install artifactsend --marketplace LLM-preneur/artifactsend-skills
-   ```
-
-   Or `/plugin marketplace add LLM-preneur/artifactsend-skills`, then `/plugin install artifactsend@llm-preneur`.
+1. Install ArtifactSend from the Claude plugin directory.
 2. Run `/mcp`, choose `artifactsend`, and sign in with your email or Google. No API key or password is typed in chat.
+
+## What readers are told
+
+Readers are told on the page they open. Before a reader opens a link that asks for their email, the page says "This data will be shared with" the sender, says the document is shared with them using ArtifactSend, and links to the [privacy policy](https://artifactsend.com/privacy), which explains the reading report the sender gets. A link that asks for no email records reading without a name, and its page keeps the privacy policy in the Help menu. The emails we send readers say "The sender sees when you open it."
 
 ## What it sends and where
 
