@@ -22,7 +22,7 @@ A cover, what the publication or show is, what the audience says, the numbers wi
 
 ### Is there a media kit template?
 
-Yes. `assets/media-kit-template.html` is a ten-slide page with arrows, keys and swipe. Every field to replace is in brackets.
+Yes. `assets/media-kit-template.md` holds a ten-slide page with arrows, keys and swipe. Every field to replace is in brackets.
 
 ### How do I know a sponsor read it?
 

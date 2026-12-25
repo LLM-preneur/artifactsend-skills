@@ -31,7 +31,7 @@ Do not invent an audience figure, a rate, a sponsor, a logo, a result or a quote
 
 ## Step 3: build it
 
-Default to a slide page: one self-contained HTML file, one screen per slide, arrows, keys and swipe to move, readable on a phone. For a newsletter or publication, start from [assets/media-kit-template.html](assets/media-kit-template.html) and replace every bracketed field. For the other kinds, keep its layout and use the slide list from the reference.
+Default to a slide page: one self-contained HTML file, one screen per slide, arrows, keys and swipe to move, readable on a phone. For a newsletter or publication, start from [assets/media-kit-template.md](assets/media-kit-template.md) (copy its HTML into a new file) and replace every bracketed field. For the other kinds, keep its layout and use the slide list from the reference.
 
 Rules that make a sponsor believe it:
 

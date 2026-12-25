@@ -1,3 +1,8 @@
+# Media kit template
+
+One self-contained HTML page for a newsletter or publication media kit. Copy the block below into a new .html file and replace every bracketed field.
+
+````html
 <!doctype html>
 <html lang="en">
 <head>
@@ -240,3 +245,5 @@ body.present{background:#1b1c20;overflow:hidden}
 </script>
 </body>
 </html>
+
+````
