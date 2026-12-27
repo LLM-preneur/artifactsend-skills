@@ -47,6 +47,11 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [confidential-information-memorandum](skills/confidential-information-memorandum/) | a business or property is for sale: a blind teaser, the memorandum behind an NDA, buyers approved one at a time |
 | [share-under-nda](skills/share-under-nda/) | a confidential file should open only after the reader proves their email and accepts an NDA |
 | [portfolio](skills/portfolio/) | a designer, developer, writer or freelancer applies for a job or pitches a client with three to five case studies |
+| [demo-follow-up](skills/demo-follow-up/) | a demo just ended: the recording and a recap go out as one link per attendee, and the seller sees who watched which part before following up |
+| [personalized-pitch-page](skills/personalized-pitch-page/) | cold or warm outreach to named accounts: one short page per prospect company, one link per person, and a list of which accounts opened it |
+| [deal-follow-up](skills/deal-follow-up/) | a seller has several proposals and decks out: a ranked list of who to follow up today and a drafted message for each, from what each buyer read |
+| [investor-pipeline](skills/investor-pipeline/) | a founder is raising: one deck link per investor and a pipeline of who opened, which slides held them, who at the firm joined, and who to follow up with |
+| [pitch-feedback-round](skills/pitch-feedback-round/) | before an investor or customer pitch: reviewers get their own link and three questions, and their comments plus what they skipped become a ranked list of fixes |
 | [digital-sales-room](skills/digital-sales-room/) | a deal has five or more people on the buying side: one room with proposal, demo, security and legal documents and a mutual action plan |
 | [rfp-response](skills/rfp-response/) | an RFP, tender or security questionnaire arrives: requirements extracted, bid or no bid, answers in the buyer's numbering, a compliance matrix |
 | [price-quote](skills/price-quote/) | a contractor, freelancer, wholesaler or service business sends a quote or estimate and wants to know when the customer looks at it |
