@@ -11,7 +11,9 @@
         "series-a-data-room",
         "vc-data-room",
         "investor-update",
-        "one-pager"
+        "one-pager",
+        "investor-pipeline",
+        "pitch-feedback-round"
       ]
     },
     {
@@ -32,7 +34,10 @@
         "price-quote",
         "statement-of-work",
         "business-case",
-        "quarterly-business-review"
+        "quarterly-business-review",
+        "deal-follow-up",
+        "demo-follow-up",
+        "personalized-pitch-page"
       ]
     },
     {
