@@ -22,6 +22,12 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 - Claude Code plugin: `/plugin install artifactsend@llm-preneur`
 - n8n node: [n8n-nodes-artifactsend](https://github.com/LLM-preneur/n8n-nodes-artifactsend). Dify plugin: [dify-plugin-artifactsend](https://github.com/LLM-preneur/dify-plugin-artifactsend)
 - For agents: [artifactsend.com/agents](https://artifactsend.com/agents?utm_source=skill&utm_medium=github&utm_campaign=readme)
+- Kiro: [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=artifactsend&config=%7B%22url%22%3A%22https%3A//artifactsend.com/mcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+- Replit: [add to Replit](https://replit.com/integrations?mcp=eyJkaXNwbGF5TmFtZSI6IkFydGlmYWN0U2VuZCIsImJhc2VVcmwiOiJodHRwczovL2FydGlmYWN0c2VuZC5jb20vbWNwIn0=)
+- Factory Droid: `droid plugin marketplace add https://github.com/LLM-preneur/artifactsend-skills`, then `droid plugin install artifactsend@llm-preneur --scope user`
+- Azure SRE Agent: Build + setup > Extensions > Plugins > Connect marketplace, and enter `https://github.com/LLM-preneur/artifactsend-skills`
+- Hermes agent: `hermes skills tap add LLM-preneur/artifactsend-skills`
+- [Privacy policy](https://artifactsend.com/privacy). Support: hello@artifactsend.com
 
 | Skill | Use it when |
 | --- | --- |
@@ -53,6 +59,12 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [brand-guidelines](skills/brand-guidelines/) | agencies, freelancers and partners need the brand rules and logo files at one address that is always current |
 | [marketing-plan](skills/marketing-plan/) | a marketing plan, launch plan or budget goes to leadership for approval |
 | [creative-brief](skills/creative-brief/) | an agency, designer, writer or video team needs a one-page brief, and the brief owner wants to know they read it |
+| [stakeholder-report](skills/stakeholder-report/) | an analysis or review made in the IDE must reach people with no seat in the tool: a page for managers, security or a client, opened by company domain |
+| [living-report](skills/living-report/) | a report or dashboard is regenerated on a schedule and readers should always see the latest at one link, with no manual share step |
+| [pr-walkthrough](skills/pr-walkthrough/) | a pull request needs explaining: what changed and why, before and after, risks and tests, as a link reviewers can open and comment on |
+| [spec-review](skills/spec-review/) | a plan, spec, PRD or RFC needs review and sign-off from people outside the repo: comments on the exact sentence, read back into the session, revised at the same link |
+| [morning-read-brief](skills/morning-read-brief/) | a daily brief on everything sent: who opened what since yesterday, who went quiet, and the follow-up to send each person, as drafts |
+| [after-call-deck](skills/after-call-deck/) | a deck or proposal is updated after each customer call: one link per account that stays the same, one link per stakeholder, and who opened which slide |
 | [prototype-feedback](skills/prototype-feedback/) | a prototype or mockup should be tried by real people: one link per tester, voice feedback, the screens they reached and what did nothing |
 | [meeting-recap](skills/meeting-recap/) | a meeting or call needs a recap: decisions, actions with an owner and a date, one link per attendee, and who read it |
 | [architecture-diagram](skills/architecture-diagram/) | a codebase should be mapped for a reviewer, new engineer or client: diagrams drawn from the code, each box linked to the file that proves it |
@@ -122,6 +134,7 @@ A deck from the pptx skill, a docx, xlsx or pdf file, an HTML page from frontend
 
 - `skills/`: every skill, one folder each (the `npx skills` format).
 - `plugins/<app>/`: a Claude Code plugin per app, with its skills and its MCP server.
+- `well-known/`: the skills index artifactsend.com serves at `/.well-known/skills/index.json` (`node well-known/build.mjs`).
 - `<app>/`: the app's npm package and its `server.json` for the official MCP registry.
 
 More: [artifactsend.com](https://artifactsend.com/?utm_source=skill&utm_medium=github&utm_campaign=readme), [MCP page](https://artifactsend.com/mcp?utm_source=skill&utm_medium=github&utm_campaign=readme), [share an HTML file your AI made](https://artifactsend.com/guides/share-html-file-from-ai?utm_source=skill&utm_medium=github&utm_campaign=readme), [share a Claude artifact privately](https://artifactsend.com/guides/share-claude-artifact-privately?utm_source=skill&utm_medium=github&utm_campaign=readme).
