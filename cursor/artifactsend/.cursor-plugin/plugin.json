@@ -1,0 +1,23 @@
+{
+  "name": "artifactsend",
+  "version": "1.8.0",
+  "description": "Share a page, report, prototype or file from Cursor as a link, and see who opened it, how far they read and what they asked. Update it at the same address. Readers are told: the page asking for their email says it is shared with the sender and links to the privacy policy.",
+  "author": {
+    "name": "ArtifactSend"
+  },
+  "homepage": "https://artifactsend.com",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
+  "license": "MIT",
+  "keywords": [
+    "share",
+    "publish",
+    "html",
+    "prototype",
+    "report",
+    "link",
+    "docsend",
+    "data-room",
+    "analytics"
+  ],
+  "logo": "assets/icon.png"
+}

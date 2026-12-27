@@ -1,0 +1,8 @@
+{
+  "name": "llm-preneur",
+  "owner": { "name": "ArtifactSend" },
+  "metadata": { "description": "ArtifactSend for Cursor: share what you make as a link and see who read it." },
+  "plugins": [
+    { "name": "artifactsend", "source": "cursor/artifactsend", "category": "productivity" }
+  ]
+}
