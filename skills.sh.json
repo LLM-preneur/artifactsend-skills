@@ -77,6 +77,9 @@
       "description": "Turn a file or page into a link people can open.",
       "skills": [
         "html-to-link",
+        "prototype-feedback",
+        "diagram",
+        "architecture-diagram",
         "share-with-tracking",
         "data-room"
       ]
@@ -87,6 +90,7 @@
       "skills": [
         "pitch-deck-link",
         "proposal-link",
+        "meeting-recap",
         "who-read-it"
       ]
     },
