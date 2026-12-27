@@ -132,4 +132,4 @@ Each prints the link and its settings as JSON. The address works once, for 15 mi
 
 ## Price
 
-Links, readers, doors, reports and data rooms in the app are free and unlimited. Sending, updating, per-person links, rooms and settings through MCP are free. Each account's first 20 other MCP actions (reports and lists) are free, then half a cent each from credits. AI answers to readers are paid per answer. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=share-with-tracking
+Links, readers, doors, reports and data rooms in the app are free and unlimited. Sending, updating, per-person links, rooms and settings through MCP are free. Reports and lists through MCP use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. AI answers to readers are paid per answer. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=share-with-tracking

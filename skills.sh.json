@@ -91,6 +91,13 @@
       ]
     },
     {
+      "title": "Automate it",
+      "description": "Send each person their own link from n8n, Zapier, Dify or a script, and act when they read it.",
+      "skills": [
+        "n8n-document-follow-up"
+      ]
+    },
+    {
       "title": "Read",
       "description": "Open a link someone shared with you.",
       "skills": [
