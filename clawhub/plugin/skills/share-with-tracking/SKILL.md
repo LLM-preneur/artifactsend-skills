@@ -55,7 +55,7 @@ Before the upload, show one short list and ask once:
 - Downloads: on or off
 - AI reading: `questions`, `full` or `off`
 
-Use the user's words where they gave them. Otherwise use the defaults (`email` access, no allow list, no expiry, downloads off, AI reading `questions`). After a yes, send without asking again.
+Use the user's words where they gave them. Otherwise use the defaults (`email` access, no allow list, no expiry, downloads off, AI reading `questions`). Send once the user says yes to these settings.
 
 What the doors mean:
 
