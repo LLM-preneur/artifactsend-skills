@@ -53,6 +53,10 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [brand-guidelines](skills/brand-guidelines/) | agencies, freelancers and partners need the brand rules and logo files at one address that is always current |
 | [marketing-plan](skills/marketing-plan/) | a marketing plan, launch plan or budget goes to leadership for approval |
 | [creative-brief](skills/creative-brief/) | an agency, designer, writer or video team needs a one-page brief, and the brief owner wants to know they read it |
+| [prototype-feedback](skills/prototype-feedback/) | a prototype or mockup should be tried by real people: one link per tester, voice feedback, the screens they reached and what did nothing |
+| [meeting-recap](skills/meeting-recap/) | a meeting or call needs a recap: decisions, actions with an owner and a date, one link per attendee, and who read it |
+| [architecture-diagram](skills/architecture-diagram/) | a codebase should be mapped for a reviewer, new engineer or client: diagrams drawn from the code, each box linked to the file that proves it |
+| [diagram](skills/diagram/) | a process, org chart, timeline, decision tree or customer journey should become a diagram anyone can open, or an existing diagram should be shared |
 | [html-to-link](skills/html-to-link/) | an HTML page, report, dashboard or Claude artifact should become a link anyone can open |
 | [pitch-deck-link](skills/pitch-deck-link/) | a deck goes to investors, one link each, and the founder wants to know who read which slides |
 | [proposal-link](skills/proposal-link/) | a proposal, media kit or sponsorship prospectus goes to clients or sponsors |
