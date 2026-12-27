@@ -1,6 +1,6 @@
 {
   "name": "artifactsend",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Send a document or page as a link, know who read it, and get told who to follow up with. Works from any chat your OpenClaw is in.",
   "author": { "name": "ArtifactSend", "email": "hello@artifactsend.com", "url": "https://artifactsend.com" },
   "homepage": "https://artifactsend.com",
