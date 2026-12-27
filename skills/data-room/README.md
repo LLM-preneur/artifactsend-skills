@@ -26,7 +26,7 @@ Yes, this one. It sends each file with `send_artifact`, then calls `make_data_ro
 
 ### Is it free?
 
-Yes. Data rooms, readers and reports are free and unlimited. Making a room through MCP is free. `room_report` through MCP is free for each account's first 20 actions, then $0.005 each. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=data-room).
+Yes. Data rooms, readers and reports are free and unlimited. Making a room through MCP is free. `room_report` through MCP uses the $1 of free credit each account gets, 2 cents each, and is unlimited on Pro. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=data-room).
 
 ### Can I limit who enters, or add an expiry or a password?
 

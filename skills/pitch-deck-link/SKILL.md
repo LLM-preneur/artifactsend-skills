@@ -58,6 +58,6 @@ An `email` door names who typed that address. Only `verified` proves it. No reco
 
 ## Price
 
-Links, readers, reports and data rooms are free and unlimited. Sending, updating and per-person links through MCP are free. Each account's first 20 report or list actions through MCP are free, then half a cent each. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=pitch-deck-link
+Links, readers, reports and data rooms are free and unlimited. Sending, updating and per-person links through MCP are free. Reports and lists through MCP use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=pitch-deck-link
 
 For every setting, file type and large uploads, use the `share-with-tracking` skill from this repository.

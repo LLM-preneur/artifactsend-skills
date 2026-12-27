@@ -1,0 +1,28 @@
+{
+  "name": "artifactsend",
+  "version": "1.0.0",
+  "description": "Send a document or page as a link, know who read it, and get told who to follow up with. Works from any chat your OpenClaw is in.",
+  "author": { "name": "ArtifactSend", "email": "hello@artifactsend.com", "url": "https://artifactsend.com" },
+  "homepage": "https://artifactsend.com",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
+  "license": "MIT",
+  "keywords": ["documents", "share-link", "data-room", "follow-up", "html"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "ArtifactSend",
+    "shortDescription": "Send a document as a link and know when to follow up.",
+    "longDescription": "Your agent sends a PDF, deck, Word file, spreadsheet, HTML page or Markdown report as a link. Readers open it in a browser. You can ask who opened it, how far they read and what they asked, or have your agent message you each morning with who to follow up with. Also makes data rooms, and reads ArtifactSend links people send you. Sign in once with Google or email.",
+    "developerName": "ArtifactSend",
+    "category": "Productivity",
+    "websiteURL": "https://artifactsend.com",
+    "privacyPolicyURL": "https://artifactsend.com/privacy",
+    "termsOfServiceURL": "https://artifactsend.com/terms",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Send this report as a link and tell me when someone opens it.",
+      "Who opened my links this week, and who should I follow up with?",
+      "Every weekday at 9, message me who to follow up with today."
+    ]
+  }
+}

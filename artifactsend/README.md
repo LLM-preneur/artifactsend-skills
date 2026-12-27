@@ -59,7 +59,7 @@ Yes. `update_artifact` pushes a new version to the same URL, and readers see it 
 
 ### Is it free?
 
-Yes. Links, readers, doors, reports and data rooms are free and unlimited, with no card. Sending and updating through MCP or the CLI is free. Reports and lists through MCP are free for the first 20 actions, then $0.005 each. AI answers to readers are $0.05 each. Sign-in with email or Google is needed once.
+Yes. Links, readers, doors, reports and data rooms are free and unlimited, with no card. Sending and updating through MCP or the CLI is free. Reports and lists through MCP use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. AI answers to readers are $0.05 each. Sign-in with email or Google is needed once.
 
 ### Can it make expiring or password-protected links?
 

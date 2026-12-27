@@ -30,7 +30,7 @@ Yes. `update_artifact` puts a new version at the same URL. `get_artifact` return
 
 ### Is it free?
 
-Yes. Links, readers, reports and data rooms are free. Sending and updating through MCP are free. Reports and lists through MCP are free for the first 20 actions, then $0.005 each. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=share-with-tracking).
+Yes. Links, readers, reports and data rooms are free. Sending and updating through MCP are free. Reports and lists through MCP use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=share-with-tracking).
 
 ### Can it make expiring or password-protected links?
 

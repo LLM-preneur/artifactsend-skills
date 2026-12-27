@@ -20,6 +20,7 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 - Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in
 - Every agent on this computer: `npx artifactsend setup`
 - Claude Code plugin: `/plugin install artifactsend@llm-preneur`
+- n8n node: [n8n-nodes-artifactsend](https://github.com/LLM-preneur/n8n-nodes-artifactsend). Dify plugin: [dify-plugin-artifactsend](https://github.com/LLM-preneur/dify-plugin-artifactsend)
 - For agents: [artifactsend.com/agents](https://artifactsend.com/agents?utm_source=skill&utm_medium=github&utm_campaign=readme)
 
 | Skill | Use it when |
@@ -58,6 +59,7 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 | [who-read-it](skills/who-read-it/) | the user asks who opened a link, what they read and who to follow up with |
 | [share-with-tracking](skills/share-with-tracking/) | a deck, document, HTML page, dashboard, video or artifact is ready to send, and the user wants to know who read it |
 | [data-room](skills/data-room/) | several documents behind one link, with folders, an NDA and watermarks |
+| [n8n-document-follow-up](skills/n8n-document-follow-up/) | a workflow in n8n, Zapier, Dify or a script should send documents and act when someone reads them |
 | [read-shared-link](skills/read-shared-link/) | someone sent you an artifactsend.com link |
 
 ## Growth
@@ -84,7 +86,7 @@ Yes. `update_artifact` pushes a new version to the same URL, and readers see it 
 
 ### Is it free?
 
-Yes. Links, readers, doors, reports and data rooms are free and unlimited, with no card. Sending, updating, per-person links, rooms and settings through MCP are free. Reports and lists through MCP are free for each account's first 20 actions, then $0.005 each. AI answers to readers are $0.05 each. Sign-in with email or Google is needed once. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=readme).
+Yes. Links, readers, doors, reports and data rooms are free and unlimited, with no card. Sending, updating, per-person links, rooms and settings through MCP are free. Reports and lists through MCP use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. AI answers to readers are $0.05 each. Sign-in with email or Google is needed once. [Pricing](https://artifactsend.com/pricing?utm_source=skill&utm_medium=github&utm_campaign=readme).
 
 ### Can it make expiring or password-protected links?
 
