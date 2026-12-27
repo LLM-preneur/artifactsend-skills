@@ -1,0 +1,369 @@
+{
+ "skills": [
+  {
+   "name": "after-call-deck",
+   "description": "After a customer or prospect call, put the updated deck, proposal or business review behind one link per customer that stays the same for the whole deal: each new version replaces the last at that link, each stakeholder gets their own link, and the next brief says who opened it and which slide they stayed on. Use when the user says update the deck after the call, send the deck to the customer, follow up with the proposal, QBR or EBR deck, the customer asked for the slides, send the recap deck, or one link for this account. Made for sales and customer success agents in Slack and Teams (Grok Bot), ChatGPT and Claude. Checks every number against the source before it goes out, keeps internal notes out of the customer copy, and never sends anything itself: the owner sends. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "ai-search-playbook",
+   "description": "Get a new website cited and recommended by ChatGPT search (GEO, AI search, LLM SEO) in days: get into Bing's index and ping IndexNow, write one answer page per buyer question with a dated comparison table, measure citations on a fixed question set, and track signups from chatgpt.com. Use when the user launches a product or site, asks how to show up in ChatGPT, Perplexity or Claude answers, wants SEO or GEO for a startup, or asks why AI assistants don't mention them. By LLM-preneur.",
+   "files": [
+    "SKILL.md",
+    "references/answer-page.md",
+    "scripts/answers-study.mjs",
+    "scripts/indexnow.mjs"
+   ]
+  },
+  {
+   "name": "architecture-diagram",
+   "description": "Map a codebase into an architecture diagram that is true to the code, and share it as one link a reviewer, new hire or client opens in a browser. Reads the repository first, then draws only what a file proves: a system context map, a service and data store map, a sequence diagram for one request, a database ER diagram or a deployment map, each box linked to the file it came from. Use when the user says draw the architecture, diagram this codebase, map this repo, explain how this system works, sequence diagram for this flow, ER diagram from the schema, onboarding diagram, or architecture overview for a pull request, a design review or a client handover. Works in Claude Code, Cursor, Codex and other coding agents. Renders Mermaid on the shared page, so readers need no tool and no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/diagram-kinds.md"
+   ]
+  },
+  {
+   "name": "board-deck",
+   "description": "Build the board deck and pre-read pack for a board meeting: a CEO letter, the numbers against plan, what changed since last meeting, the two or three decisions the board must make, and the items to approve. Versions for a venture-backed startup and for a nonprofit board. Sends the pack as a private room, one access per director, and shows who read it before the meeting so the time goes to discussion. Use when the user says board deck, board meeting deck, board pack, board book, board materials, board pre-read, board presentation, board of directors update, nonprofit board report, or did the board read the deck. Also works share-only for a finished deck. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/pack.md"
+   ]
+  },
+  {
+   "name": "brand-guidelines",
+   "description": "Create brand guidelines that outside people can follow without asking: the logo with clear space and misuse examples, colors with exact codes and contrast pairs, typography, voice with do and do not examples, imagery, and ready-made applications, with the asset files to download. Versions for a startup's first one-page guide, a full guide for a growing company, and a partner or reseller guide. Shares it as one link that always shows the current version, with the logo files beside it, and shows which agencies, freelancers and partners opened it. Use when the user says brand guidelines, brand guide, style guide, brand book, brand kit, logo usage, brand assets, brand identity document, tone of voice guide, or send our brand guidelines to an agency. Also works share-only for a finished guide. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/guide.md"
+   ]
+  },
+  {
+   "name": "business-case",
+   "description": "Write the business case a champion takes to their finance team or leadership to get a purchase or a project approved: the problem and what it costs today, the options including doing nothing, the costs over three years, the return with payback and the assumptions behind it, the risks and the decision asked for. For a seller, builds it in the buyer's own numbers for the champion to present; for an employee, builds it for an internal budget request. Sends it as one link per approver and shows who read the numbers. Use when the user says business case, business case template, ROI calculation, return on investment, cost benefit analysis, justify a purchase, budget request, investment proposal, payback period, or did finance read the business case. Also works share-only for a finished case. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/case.md"
+   ]
+  },
+  {
+   "name": "business-proposal",
+   "description": "Write a business proposal a client can say yes to, and send it as a link that shows when they opened it and which section they spent time on (scope, price, terms), so the follow-up is about what they actually read. Builds the proposal from the client's own words: their problem, the outcome, scope in and out, two or three priced options, timeline, proof and a dated next step. Use when the user says write a proposal, business proposal, sales proposal, service proposal, consulting or agency or freelance proposal, project proposal for a client, quote or statement of work, proposal template, send this proposal to the client, or did the client read my proposal. Also works share-only for a finished PDF, Word or PowerPoint proposal. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/structure.md"
+   ]
+  },
+  {
+   "name": "case-study",
+   "description": "Write a customer case study that sales can send and a buyer believes: the customer and their situation, the problem and what it cost, why they chose this, how the rollout went, the results in numbers with dates, and the customer's own words. Includes the interview questions, the approval steps with the customer, and short versions for a slide, an email and a one-page PDF. Sends it for the customer's sign-off, then gives sales one link per prospect and shows which case studies prospects read. Use when the user says case study, case study template, customer story, customer success story, success story, testimonial, write up a customer win, customer reference, or which prospects read our case study. Also works share-only for a finished case study. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/story.md"
+   ]
+  },
+  {
+   "name": "confidential-information-memorandum",
+   "description": "Prepare the documents that sell a business or a property: a one-page blind teaser with no name on it, then the confidential information memorandum (CIM) or offering memorandum that a buyer reads after signing an NDA. Covers a small business sale, a software or online business sale, and a commercial real estate offering memorandum. Shares the teaser openly and the memorandum behind an NDA with a watermark, opens it buyer by buyer, and shows which buyers read the financials. Use when the user says confidential information memorandum, CIM, offering memorandum, OM, information memorandum, sell my business, business for sale package, teaser, blind profile, business broker listing, M&A buyer list, or which buyers read the memorandum. Also works share-only for a finished memorandum. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/outline.md"
+   ]
+  },
+  {
+   "name": "creative-brief",
+   "description": "Write a creative brief that an agency, designer, writer or video team can start from without a meeting: the business problem, the audience and what they think now, the single thing the work must say, the reason to believe it, the deliverables with sizes and formats, mandatories, budget, dates and who approves. Versions for an ad campaign, a website or landing page, a video, a brand identity, and a content or social brief. Sends it as one link per person on the creative team, collects their questions on the brief itself, and shows who read it before kickoff. Use when the user says creative brief, creative brief template, campaign brief, design brief, agency brief, video brief, content brief, project brief for a designer, or has the agency read the brief. Also works share-only for a finished brief. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/brief.md"
+   ]
+  },
+  {
+   "name": "data-room",
+   "description": "Build a virtual data room for fundraising, due diligence, M&A, a board or a client: several documents behind one link, with folders, an NDA readers accept first, watermarks with each reader's email, and a report of who opened which document and for how long. Use when the user says data room, deal room, diligence folder, investor folder, or wants to share many files with one tracked link. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "diagram",
+   "description": "Turn a description, notes, a spreadsheet or a messy whiteboard photo into a clear diagram and share it as one link anyone opens in a browser: a process flowchart, a decision tree, an org chart, a project timeline or roadmap, a customer journey, a swimlane of who does what, or a mind map. Use when the user says make a diagram, draw a flowchart, map this process, org chart, roadmap, timeline, Gantt chart, decision tree, customer journey, how it works diagram, or turn this into a visual. Checks the diagram against what the user said, renders it on the shared page so readers need no app or account, and shows who opened it. Also shares a diagram that already exists (Mermaid, Excalidraw, draw.io, Lucidchart, Miro or Figma export). Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/kinds.md"
+   ]
+  },
+  {
+   "name": "digital-sales-room",
+   "description": "Build a digital sales room for one deal: a single link where the buyer finds the proposal, the deck, the demo recording, the security and legal documents, pricing and a mutual action plan with dates, in folders by who needs them. Opens folders per stakeholder (champion, finance, IT and security, legal, executive), answers buyer questions in the room, and shows the seller who in the buying group has read what. Use when the user says digital sales room, deal room, buyer room, sales room, mutual action plan, close plan, buyer enablement, send everything to the buying committee, security questionnaire for a deal, or which stakeholders have read the proposal. Also works share-only when the deal documents exist. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/room.md"
+   ]
+  },
+  {
+   "name": "html-to-link",
+   "description": "Publish an HTML page, report, dashboard, prototype or Claude artifact to a live link anyone can open in a browser, then see who opened it. Use when the user says publish this page, host this HTML, put this online, turn this HTML into a link, give me a URL for this, share this report or dashboard, share this Claude artifact outside my company, or send this page to a client. Works for HTML made by Claude Code, Codex, Cursor or any tool, with its images, CSS, JS and fonts. Readers need no account. Also sets who can open it (anyone, people who give an email, or named people only), expiry and updates at the same URL. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "investor-update",
+   "description": "Write the monthly or quarterly investor update a founder sends to investors and advisors: the numbers against last period, highlights, lowlights stated plainly, cash and runway, and specific asks. Also the quarterly update a fund manager sends to limited partners. Sends it as one link per investor, so the founder sees who read it and who never opened it, and keeps every update in one room that becomes the record for the next round. Use when the user says investor update, monthly update, quarterly update, shareholder update, update email to investors, LP update, investor newsletter, investor update template, or which investors read my update. Also works share-only for an update already written. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/format.md"
+   ]
+  },
+  {
+   "name": "lead-magnet",
+   "description": "Create a lead magnet that people give a work email for and actually finish: a checklist, template, calculator, short guide, swipe file or benchmark report that solves one narrow problem for one kind of buyer. Publishes it behind an email door that refuses fake and throwaway addresses, gives one tracked link per channel (LinkedIn, newsletter, ad, partner) to see which brings real readers, and lists each lead with how much they read so sales follows up with the right ones. Use when the user says lead magnet, lead magnet ideas, gated content, ebook, free guide, checklist, template download, content upgrade, opt-in offer, capture emails, generate leads with content, or which leads read my guide. Also works share-only for a finished PDF. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/formats.md"
+   ]
+  },
+  {
+   "name": "living-report",
+   "description": "Publish a report that an agent regenerates on a schedule (weekly metrics, a dashboard, test or benchmark results, a dependency or security scan, an incident status page, a client report) to one link that never changes, with no manual share click after each run. Use when the user says publish this every week, keep this dashboard up to date for stakeholders, automate this report, post the nightly results somewhere people can see, status page for this incident, or the link should stay the same. First run creates the link; every later run replaces the content at that link, records what changed, and readers who follow it get an email. Works in unattended runs in Claude Code, Cursor, Grok Build, Codex and CI. Readers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "marketing-plan",
+   "description": "Write a marketing plan that leadership can approve and a team can run: the business goal turned into marketing targets, who the customer is, the two or three channels chosen and why, the budget by channel, the calendar, who owns what and how results will be measured. Versions for a startup's first plan, an annual plan for a marketing team, a product launch plan, and a local or small business plan. Sends it for approval with one link per approver, collects comments on the document, and shows who read the budget before the meeting. Use when the user says marketing plan, marketing plan template, marketing strategy, go-to-market plan, product launch plan, annual marketing plan, marketing budget, campaign plan, or has leadership read the marketing plan. Also works share-only for a finished plan. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/plan.md"
+   ]
+  },
+  {
+   "name": "media-kit",
+   "description": "Build a media kit that gets sponsors to book: who the audience is, the numbers with their dates, the placements and prices, proof from past sponsors and the next open dates. Versions for a newsletter, a podcast, a creator or influencer, and a publication or directory. Sends it as one link per sponsor, so the seller sees which sponsor opened it and whether they read the rates, and updates the numbers at the same link every quarter. Use when the user says media kit, media kit template, sponsor kit, rate card, advertise with us page, newsletter sponsorship, podcast sponsorship, influencer or creator media kit, brand deal, send my media kit to sponsors, or did the sponsor read my rates. Also works share-only for a finished PDF or deck. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "assets/media-kit-template.md",
+    "references/audiences.md"
+   ]
+  },
+  {
+   "name": "meeting-recap",
+   "description": "Turn meeting notes or a call transcript into a one-page recap and send it as one link per attendee, then see who read it and which decision or action they looked at. Writes decisions, action items with one owner and a date each, open questions and the next meeting, in the order a busy reader needs them. Use when the user says write the meeting recap, send the follow-up, summarize this call, meeting minutes, action items from this transcript, post-call email, sales call follow-up, kickoff recap, or client meeting summary. For a sales or client call it adds what was agreed, what the customer asked for and the next step with a date. Works with notes from any recorder or notetaker and with bots in Slack and Teams. Readers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "morning-read-brief",
+   "description": "A daily brief of what happened to everything the user sent: who opened which proposal, deck, recap or data room since yesterday, what they read and asked, who went quiet, and the one follow-up worth sending to each, drafted for approval. Use when the user says morning briefing, what happened overnight, who read my proposal, who should I follow up with today, any activity on my links, check my deals, or set this up every morning. Made for agents that run on a schedule or live in Slack and Teams (Grok Bot, ChatGPT, Claude). Ranks people by what they did, not by how recently they opened, drafts each follow-up from what that person actually read, and never sends anything itself. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "n8n-document-follow-up",
+   "description": "Build an automation that sends each person their own link to a proposal, quote, deck or report, then acts when they read it: a Slack message, a CRM update, a follow-up task or a morning list. Use when the user works in n8n, Zapier, Make or Dify, or with webhooks or a script, and wants to send documents automatically, know when a proposal was read, start a workflow when someone opens or finishes a document, or publish a report an AI step wrote. Covers the ArtifactSend API, signed events and ready n8n recipes. By ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/n8n.md"
+   ]
+  },
+  {
+   "name": "one-pager",
+   "description": "Write a one-pager that a busy reader finishes and can act on: one page, one audience, one ask. Versions for a startup one-pager for investors, a product sell sheet for buyers and distributors, a company overview for partners, a real estate property flyer, and a nonprofit case for support. Sends it as one link per person so the sender sees who opened it, and updates it at the same link. Use when the user says one-pager, one pager template, one sheet, sell sheet, sales sheet, product sheet, fact sheet, company overview, executive summary, investor one-pager, teaser, property flyer, leave-behind, or did they read my one-pager. Also works share-only for a finished page or PDF. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/layouts.md"
+   ]
+  },
+  {
+   "name": "pitch-deck",
+   "description": "Write an investor pitch deck and send it with one tracked link per investor, then use the slide-by-slide reading report to see who is interested, which slide loses people and who to follow up with. Builds a 10 to 12 slide seed or Series A deck from the founder's real numbers: one message per slide, a headline that states the point, the traction and the ask. Use when the user says write my pitch deck, investor deck, fundraising deck, seed deck, Series A deck, pitch deck outline or template, review my deck, send my deck to investors, or which slides did investors read. Also works share-only for a finished PowerPoint, PDF, Keynote export or HTML deck. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/slides.md"
+   ]
+  },
+  {
+   "name": "pitch-deck-link",
+   "description": "Send a pitch deck, investor update or fundraising memo as a tracked link, with one link per investor, and see who opened it, which slides they read and when to follow up. Use when the user is fundraising or says send my deck to investors, share my pitch deck, one link per investor, did the investor open my deck, which slides did they read, who should I follow up with, I need a DocSend alternative for my deck, or make a data room for due diligence. Works with PowerPoint, PDF, Keynote exports and HTML decks. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "portfolio",
+   "description": "Build a portfolio that wins the job or the client: three to five case studies that show the problem, what the person did and the result, picked for one specific role or client, with a short introduction and a clear way to get in touch. Versions for a designer, a developer, a writer or marketer, a photographer or videographer, an architect, and a freelancer or agency. Sends one link per company or client so the sender sees who opened it and which case study they read before the interview. Use when the user says portfolio, portfolio website, design portfolio, UX portfolio, case study, case study template, work samples, writing samples, creative portfolio, send my portfolio to a recruiter or client, or did they look at my portfolio. Also works share-only for a finished PDF or page. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/case-study.md"
+   ]
+  },
+  {
+   "name": "pr-walkthrough",
+   "description": "Explain a pull request to the person reviewing it: one page with what changed and why, before and after, the risky parts, how it was tested and what to look at first, published as a link every reviewer can open and comment on, then pasted into the pull request. Use when the user says write a walkthrough for this PR, explain this change to the reviewer, before and after for this PR, summarize this diff for a non-engineer, help my reviewer, or the reviewer can't open my artifact. Reads the real diff, draws only what the diff shows, never includes secrets, and reads the reviewers' comments back so the agent can answer or fix them. Works in Claude Code, Cursor, Grok Build and Codex with GitHub, GitLab or Bitbucket. Reviewers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "press-kit",
+   "description": "Build a press kit a journalist can use on deadline: the story in one paragraph, facts and figures, founder or artist bios, approved quotes, logos, photos and product shots in every size, past coverage and a contact who answers. Versions for a company or product launch and for an artist, band, author or filmmaker (an electronic press kit, EPK). Shares it as one open link with every file downloadable, and shows which outlets opened it and what they downloaded. Use when the user says press kit, media kit for press, electronic press kit, EPK, press page, newsroom, launch announcement assets, brand assets for journalists, send my press kit, or did the journalist open it. Also works share-only for files that are ready. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/contents.md"
+   ]
+  },
+  {
+   "name": "price-quote",
+   "description": "Write a price quote or estimate a customer can say yes to: what is included line by line, the total with tax, what is not included, how long the price holds, the payment terms and how to accept. Versions for a contractor or trades job, a freelancer or agency project, a product or wholesale order, and a software or service subscription. Sends it as a link so the sender sees the moment the customer opens it and how often they come back, and revises the price at the same link. Use when the user says quote, price quote, quotation, quote template, estimate, job estimate, bid for a job, pricing proposal, send a quote to a customer, or did the customer look at my quote. Also works share-only for a finished quote. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/quote.md"
+   ]
+  },
+  {
+   "name": "proposal-link",
+   "description": "Send a proposal, quote, media kit, sponsorship prospectus or statement of work as a tracked link and know when the client opened it and what they read, so the user follows up at the right time. Use when the user is an agency, freelancer, consultant, newsletter or event organizer and says send this proposal to the client, share my media kit with sponsors, send the sponsorship deck, did the client open my proposal, did the sponsor read the rates page, when should I follow up, or tell me when they open it. One link per client or sponsor. Works with PDF, Word, PowerPoint and HTML. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "prototype-feedback",
+   "description": "Put a prototype in front of real people and get feedback you can act on: publish the HTML or React prototype a coding agent just built as one link, give each tester their own link, let them talk out loud while they use it, then read back which screens they reached, what they pressed that did nothing and what they said. Use when the user says share this prototype, get feedback on this mockup, user test this, send this demo to a client, test this with five people, collect feedback on my app, or show this to a stakeholder before we build it. Writes the test plan (who, what task, what counts as a pass), keeps real data and secrets out of the build, and turns the findings into a ranked fix list. Works in Claude Code, Cursor, Codex, Grok Build and other coding agents. Testers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "quarterly-business-review",
+   "description": "Build the quarterly business review (QBR) a customer success or account manager presents to a customer: the goals the customer set, results against them in the customer's numbers, what was delivered, what went wrong, recommendations and the plan for next quarter, with the renewal or expansion conversation in its place. Also the agency version for a client. Sends the deck before the meeting as one link per stakeholder, shows who read it, and keeps every review in one room for the renewal. Use when the user says QBR, quarterly business review, business review deck, executive business review, EBR, account review, customer review meeting, client quarterly report, renewal review, or did the customer read the QBR. Also works share-only for a finished deck. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/review.md"
+   ]
+  },
+  {
+   "name": "read-shared-link",
+   "description": "Open and read a document or data room someone shared through an artifactsend.com link (artifactsend.com/d/... or /r/...), answer questions about it, and reply to the sender. Use when the user pastes an ArtifactSend link, asks to summarize or question a shared deck, memo or data room, or wants to message the person who sent it.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "rfp-response",
+   "description": "Write a response to a request for proposal (RFP), tender, RFI or security questionnaire: read the buyer's document, list every requirement and deadline, decide whether to bid, answer each question in the buyer's numbering with proof, and build the compliance matrix evaluators score from. Sends the response as a tracked link or a room with its attachments, and shows which evaluators read which sections. Use when the user says RFP, request for proposal, RFP response, respond to an RFP, tender, bid response, RFI, RFQ, vendor questionnaire, security questionnaire, compliance matrix, proposal for a government or enterprise bid, or did the evaluators read our response. Also works share-only for a finished response. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/response.md"
+   ]
+  },
+  {
+   "name": "sales-deck",
+   "description": "Build a sales deck around one buyer's problem: their situation in their words, what it costs them, how the product fixes it, proof from a customer like them, the price and the next step. Versions for a live first call, a leave-behind the champion forwards, and a deck for the economic buyer. Sends one link per stakeholder so the seller sees who in the buying group opened it and which slides they read. Use when the user says sales deck, sales presentation, sales pitch deck, customer presentation, demo deck, leave-behind, follow-up deck, product presentation for a client, or which stakeholders read my deck. Also works share-only for a finished deck. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/slides.md"
+   ]
+  },
+  {
+   "name": "seed-data-room",
+   "description": "Build a seed round data room that an investor can review in one sitting: the right folders, the 15 to 20 documents a pre-seed or seed investor asks for, a gap report of what is missing or out of date, and one link with an NDA, a watermark and a report of who read what. Two stages in one room: a first-look set for every investor, and a diligence set that opens only for the investors who gave a term sheet. Use when the user says seed data room, pre-seed data room, investor data room, what goes in a data room, an investor asked for our data room, due diligence folder for our raise, or wants to share fundraising documents with investors. Also works share-only when the files are already organized. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/checklist.md"
+   ]
+  },
+  {
+   "name": "series-a-data-room",
+   "description": "Build a Series A data room for institutional due diligence: nine numbered folders, the documents a lead investor's partners, finance team and lawyers each ask for, a gap report that catches what stalls a close (cap table errors, missing IP assignments, metrics that disagree with the deck), and one link with an NDA, watermark, per-firm folder access and a report of who read what. Use when the user says Series A data room, Series A due diligence, diligence request list, investor diligence checklist, our lead sent a DD list, prepare for due diligence, or data room for a priced round. Also fits a Series B with the same structure. Works share-only when the files are already organized. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/checklist.md"
+   ]
+  },
+  {
+   "name": "share-under-nda",
+   "description": "Share a confidential file so that nobody opens it before accepting a non-disclosure agreement: the reader proves their email, accepts the NDA on screen, and only then sees the document, with their email watermarked on each page and a record of who accepted and when. Sets up the agreement text for a property listing (rent roll, financials, plans), a business sale, a startup or invention, a contractor or vendor, and a job candidate. Use when the user says NDA, non-disclosure agreement, NDA template, NDA form, confidentiality agreement, sign an NDA before viewing, NDA for a property or real estate listing, NDA gate, click-through NDA, or who accepted my NDA. Works for one file or many. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/agreements.md"
+   ]
+  },
+  {
+   "name": "share-with-tracking",
+   "description": "Share a finished file, pitch deck or page as a tracked link and see who opened it, how far they read, time per section and what they asked. Use right after making something the user will send outside, such as a deck from the pptx skill, a Word, Excel or PDF file, an HTML report, dashboard or prototype from Claude Code, Codex or Cursor, a frontend-design page, a Slidev or Marp deck, a HyperFrames, HeyGen, Runway, Synthesia, Higgsfield or Descript video, a Gamma deck or Carbone document, a Markdown report or a Claude artifact. Also use when the user wants to send, share or publish a file or page, get a link for a client or investor, know who read it, needs a DocSend alternative, one link per person, an email gate, an allow list, expiry or a reading report. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/creators.md"
+   ]
+  },
+  {
+   "name": "spec-review",
+   "description": "Get a plan, spec, PRD, RFC, design doc or ADR reviewed by people who are not in the repo: publish it as one page where a PM, designer, lead, client or legal reviewer comments on the exact sentence, then read every comment back into the session, revise, and put the new version at the same link. Use when the user says share this plan for review, send the spec to my PM, get feedback on this RFC, they don't have GitHub access, collect comments on this design doc, who has read the spec, or get sign-off before I build. Adds a decisions-needed block with one named owner each, shows who read which section and who has not opened it, and records sign-off. Works in Claude Code, Cursor, Grok Build and Codex. Reviewers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "sponsorship-deck",
+   "description": "Build a sponsorship deck that a company's marketing team can approve: who attends or belongs, what a sponsor gets at each tier with the price, what past sponsors got out of it, and the deadline. Versions for a conference or event, a community or meetup, a sports team or club, and a nonprofit or fundraiser. Sends one link per sponsor prospect so the organizer sees who opened it and which tier they studied, and closes each tier at the same link as it sells out. Use when the user says sponsorship deck, sponsorship proposal, sponsorship package, sponsor prospectus, sponsorship tiers or levels, event sponsors, find sponsors for my event, sponsorship letter, or did the sponsor read my deck. Also works share-only for a finished deck or PDF. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/tiers.md"
+   ]
+  },
+  {
+   "name": "stakeholder-report",
+   "description": "Turn an analysis the agent just made (architecture review, security review, vendor comparison, migration plan, metrics readout, research summary, a Cursor canvas) into one page that people without a seat in the tool can open: a manager, security, procurement, finance, an auditor, a client. Use when the user says share this with my manager, send this analysis to security, export this canvas, they don't have Cursor, they are not on the repo, make this a PDF for leadership, or write this up for stakeholders. Rewrites the finding for a reader who was not in the session, keeps code and secrets out, opens the page only to the right company domains, and reads back who opened it and what they asked. Works in Cursor, Grok Build, Claude Code and Codex. Readers need no account. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  },
+  {
+   "name": "statement-of-work",
+   "description": "Write a statement of work (SOW) or scope of work that prevents scope creep: the outcome, each deliverable with its acceptance test, what is out of scope, the timeline with milestones, who does what on both sides, the price and payment schedule, and how changes are handled. Versions for a consulting or agency engagement, a software development project, a construction or trades job, and a marketing retainer. Sends it for review as one link per approver, collects questions on the document, and shows who has read it before signature. Use when the user says statement of work, SOW, scope of work, scope document, project scope, work order, engagement letter, deliverables and milestones, or has the client read the SOW. Also works share-only for a finished SOW. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/sow.md"
+   ]
+  },
+  {
+   "name": "vc-data-room",
+   "description": "Build the due diligence data room a venture or private equity fund manager shows to limited partners when raising a new fund: a Start here guide that answers the diligence questions in one read, the deck, a one-pager and the due diligence questionnaire at the top, one folder per prior fund with every investor update, annual report and investment memo, and a performance sheet per fund. Reports what is missing, then shares it as one link with verified access, an NDA, a watermark and a report of which LP read what. Use when the user says VC data room, venture fund data room, fund data room, LP data room, Fund II or Fund III data room, LP due diligence, DDQ, fundraising from limited partners, emerging manager data room, family office or fund of funds diligence, or track record documents. Also works share-only when the files are organized. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/structure.md"
+   ]
+  },
+  {
+   "name": "vdr",
+   "description": "Set up a VDR (virtual data room) for a deal: an M&A sale or acquisition, due diligence, a financing, a real estate transaction, a licensing or partnership deal, or an audit. Builds the numbered index buyers expect, sorts the files into it, reports what is missing, stages disclosure so the most sensitive documents open last, gives each bidder and their advisors their own access, runs the Q&A log, and reports which bidder read which documents. Use when the user says VDR, virtual data room, virtual deal room, M&A data room, due diligence data room, deal room, data room index, due diligence checklist, sell-side or buy-side diligence, VDR software, VDR providers, or secure data room. Also works share-only when the files are organized. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/index.md"
+   ]
+  },
+  {
+   "name": "white-paper",
+   "description": "Write a B2B white paper that a buyer forwards to their boss: a problem stated with evidence, why current approaches fall short, a better approach explained without a sales pitch, proof, and what to do next. Versions for a problem and solution paper, a technical or backgrounder paper, a research or benchmark report, and a policy paper. Publishes it gated or open, gives one tracked link per channel and per target account, and shows which companies read which sections. Use when the user says white paper, whitepaper, white paper template, thought leadership report, research report, industry report, technical paper, ebook for B2B, position paper, or which accounts read our white paper. Also works share-only for a finished PDF. Built on ArtifactSend.",
+   "files": [
+    "SKILL.md",
+    "references/paper.md"
+   ]
+  },
+  {
+   "name": "who-read-it",
+   "description": "Report who opened a shared link, how far each person read, which sections or slides held them, what they asked, and who to follow up with today. Use when the user asks who read my deck, did they open it, has anyone looked at the proposal, what happened with my links today, who should I follow up with, what did readers ask, or wants a daily or weekly digest of opens. Covers every ArtifactSend link, data room and video. Free, by ArtifactSend.",
+   "files": [
+    "SKILL.md"
+   ]
+  }
+ ]
+}

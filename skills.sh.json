@@ -77,6 +77,10 @@
       "description": "Turn a file or page into a link people can open.",
       "skills": [
         "html-to-link",
+        "stakeholder-report",
+        "living-report",
+        "pr-walkthrough",
+        "spec-review",
         "prototype-feedback",
         "diagram",
         "architecture-diagram",
@@ -91,6 +95,8 @@
         "pitch-deck-link",
         "proposal-link",
         "meeting-recap",
+        "after-call-deck",
+        "morning-read-brief",
         "who-read-it"
       ]
     },
