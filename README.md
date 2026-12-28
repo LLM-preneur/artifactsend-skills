@@ -18,6 +18,7 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 - MCP server: `https://artifactsend.com/mcp` (Streamable HTTP, OAuth; official registry `com.artifactsend/mcp`)
 - Skills: `npx skills add llm-preneur/artifactsend-skills`
 - Claude Code: `claude mcp add --transport http artifactsend https://artifactsend.com/mcp`, then `/mcp` to sign in
+- Cline: add `https://artifactsend.com/mcp` as a `streamableHttp` server, then sign in ([steps](llms-install.md))
 - Every agent on this computer: `npx artifactsend setup`
 - Claude Code plugin: `/plugin install artifactsend@llm-preneur`
 - n8n node: [n8n-nodes-artifactsend](https://github.com/LLM-preneur/n8n-nodes-artifactsend). Dify plugin: [dify-plugin-artifactsend](https://github.com/LLM-preneur/dify-plugin-artifactsend)
