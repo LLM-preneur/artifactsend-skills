@@ -1,0 +1,45 @@
+# Publishing `server.json` to the official MCP registry
+
+`server.json` in this folder is the source for the registry entry `com.artifactsend/mcp`. Merging a change here does
+not update the registry. Someone with the domain key has to publish it.
+
+## State on 2026-12-27
+
+| | Version | Repository address in the entry |
+| --- | --- | --- |
+| Registry (latest) | 1.0.3 | `github.com/LLM-preneur/skills` (the old name, redirects) |
+| This repo, `main` | 1.0.4 | `github.com/LLM-preneur/artifactsend-skills` |
+
+Check the registry at any time:
+
+```sh
+curl -s 'https://registry.modelcontextprotocol.io/v0/servers?search=com.artifactsend'
+```
+
+## Steps
+
+1. Publish 1.0.4 from this folder. The private key for the `artifactsend.com` domain is in the site's secret store
+   (name in `docs/HANDOFF.md` of the site repo). Pass it to the command without printing it.
+
+   ```sh
+   cd artifactsend
+   mcp-publisher login http --domain artifactsend.com --private-key <key>
+   mcp-publisher publish
+   ```
+
+2. Confirm the registry shows 1.0.4 as latest with the new repository address (the `curl` above).
+
+3. Ask GitHub to include the server in the GitHub MCP Registry. Their registry is curated, and their blog asks
+   publishers to write to partnerships@github.com. Send from hello@artifactsend.com:
+
+   > Subject: Add com.artifactsend/mcp to the GitHub MCP Registry
+   >
+   > ArtifactSend is in the official MCP registry as com.artifactsend/mcp (remote server, OAuth). It lets an agent
+   > share a file as a link and see who read it. Could you include it in the GitHub MCP Registry?
+   > Repo: github.com/LLM-preneur/artifactsend-skills
+
+4. Tick the boxes in the pull request that added this file, or note the date here.
+
+## Next time
+
+Raise `version` in `server.json` for every change to the entry. The registry refuses a version it already holds.
