@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "artifactsend",
+  "displayName": "ArtifactSend",
+  "version": "1.7.11",
+  "description": "Send a file, deck or page as a link, know when it was opened and what was read, and follow up at the right time. Data rooms and 52 skills.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Share this file as an ArtifactSend link and tell me when it is opened",
+    "Build a seed data room from this folder and give me one link per investor",
+    "Which of my links were opened this week, and who should I follow up with?"
+  ],
+  "author": {
+    "name": "Vela Partners",
+    "url": "https://vela.partners"
+  },
+  "homepage": "https://artifactsend.com",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
+  "license": "MIT",
+  "keywords": [
+    "share",
+    "link",
+    "data-room",
+    "pitch-deck",
+    "docsend",
+    "analytics",
+    "sales",
+    "fundraising"
+  ]
+}

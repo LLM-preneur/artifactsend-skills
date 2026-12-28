@@ -28,6 +28,7 @@ Share a document, pitch deck, HTML page, dashboard, video or Claude artifact as 
 - Factory Droid: `droid plugin marketplace add https://github.com/LLM-preneur/artifactsend-skills`, then `droid plugin install artifactsend@llm-preneur --scope user`
 - Azure SRE Agent: Build + setup > Extensions > Plugins > Connect marketplace, and enter `https://github.com/LLM-preneur/artifactsend-skills`
 - Hermes agent: `hermes skills tap add LLM-preneur/artifactsend-skills`
+- Google Antigravity: `agy plugin install https://github.com/LLM-preneur/artifactsend-skills`, then sign in when the ArtifactSend server asks
 - [Privacy policy](https://artifactsend.com/privacy). Support: hello@artifactsend.com
 
 | Skill | Use it when |
@@ -140,6 +141,7 @@ A deck from the pptx skill, a docx, xlsx or pdf file, an HTML page from frontend
 
 - `skills/`: every skill, one folder each (the `npx skills` format).
 - `plugins/<app>/`: a Claude Code plugin per app, with its skills and its MCP server.
+- `.antigravity-plugin/plugin.json` and `mcp_config.json`: the Google Antigravity plugin (this repo is the plugin root; it loads `skills/` and the MCP server).
 - `well-known/`: the skills index artifactsend.com serves at `/.well-known/skills/index.json` (`node well-known/build.mjs`).
 - `<app>/`: the app's npm package and its `server.json` for the official MCP registry.
 

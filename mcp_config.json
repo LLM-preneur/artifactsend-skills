@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "artifactsend": {
+      "serverUrl": "https://artifactsend.com/mcp"
+    }
+  }
+}
