@@ -30,7 +30,8 @@ curl -s 'https://registry.modelcontextprotocol.io/v0/servers?search=com.artifact
 2. Done for 1.0.4. Confirm the registry shows the new version as latest with the right repository address (the `curl`
    above). The search can take a minute to catch up.
 
-3. Ask GitHub to include the server in the GitHub MCP Registry. Their registry is curated, and their blog asks
+3. Done on December 27, 2026, with slightly edited words. Waiting for GitHub, who give no timeline. Ask GitHub to
+   include the server in the GitHub MCP Registry. Their registry is curated, and their blog asks
    publishers to write to partnerships@github.com. Send from hello@artifactsend.com:
 
    > Subject: Add com.artifactsend/mcp to the GitHub MCP Registry
