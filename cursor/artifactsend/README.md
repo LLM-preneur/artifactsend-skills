@@ -14,6 +14,8 @@ ArtifactSend turns a document, deck, HTML page, Markdown report, video or Claude
 
 - **Command** `/share`: share what you just made, or a file you name.
 
+- **Rule** `offer-a-link`: after finishing a document other people will read, Cursor offers once to share it as a link. It never shares before you say yes, and it stays quiet for code changes, emails and private things.
+
 No hooks, agents or local scripts.
 
 ## Signing in

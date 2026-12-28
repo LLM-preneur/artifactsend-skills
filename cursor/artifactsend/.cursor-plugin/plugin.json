@@ -1,6 +1,6 @@
 {
   "name": "artifactsend",
-  "version": "1.8.4",
+  "version": "1.8.5",
   "description": "Share important documents from Cursor and know when to follow up. Ask Cursor to share a page, a report, a prototype, a deck, or a PDF, Word, PowerPoint or Excel file, and you get one link. You choose the door: open, email, a 6-digit email code, Google sign-in, or only certain emails or company domains. You can make one link per person and set an expiry.\n\nLater, ask \"who read it?\" Cursor answers from the real reading data: who opened it, when, how long they spent on each page, slide or section, how far they got, and what they asked. Fix something and say \"put the new version behind the same link\", and readers see the update at the link they already have.\n\nData rooms put many documents behind one link and one door, with folders, an NDA readers accept first, and a watermark with each reader's email. You see who opened which document. Later, change the room from the chat: add or remove documents, make folders, choose who sees which folders, answer readers' questions, and let in people who asked for access.\n\nSomeone sent you an ArtifactSend link? Paste it and Cursor can read it with you, under the sender's rules, and draft a reply you approve.\n\nMade by Vela Partners.",
   "author": {
     "name": "ArtifactSend"
