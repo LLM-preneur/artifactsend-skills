@@ -63,7 +63,7 @@ Show the deck to the user and revise until they approve it. Then list every `[ne
 
 Needs the ArtifactSend MCP server (`send_artifact`, `link_for_person`, `link_report`). If missing, the user adds it once and signs in with OAuth in the browser:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token.
 

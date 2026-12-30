@@ -48,7 +48,7 @@ Show the pack to the user and revise until they approve it. Do not send it with 
 
 Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`, `answer_room_question`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 

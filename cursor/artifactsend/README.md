@@ -1,6 +1,6 @@
 # ArtifactSend plugin
 
-Share a page, report, prototype or file from Cursor as a link, see who read it, build a data room, and read links other people send you.
+Share a page, report, prototype or file from Grok Build as a link, see who read it, build a data room, and read links other people send you.
 
 ArtifactSend turns a document, deck, HTML page, Markdown report, video or Claude artifact into an artifactsend.com link. The sender sees who opened it, how far they read, time per section or slide, and the questions their AI asked. Free to use; see [pricing](https://artifactsend.com/pricing).
 
@@ -14,13 +14,15 @@ ArtifactSend turns a document, deck, HTML page, Markdown report, video or Claude
 
 - **Command** `/share`: share what you just made, or a file you name.
 
-- **Rule** `offer-a-link`: after finishing a document other people will read, Cursor offers once to share it as a link. It never shares before you say yes, and it stays quiet for code changes, emails and private things.
+- **Command** `/example`: see how it works with a sample, with no file of your own.
+
+- **Rule** `offer-a-link`: after finishing a document other people will read, Grok Build offers once to share it as a link. It never shares before you say yes, and it stays quiet for code changes, emails and private things.
 
 No hooks, agents or local scripts.
 
 ## Signing in
 
-Open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email. No API key or password is typed in chat.
+Open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email. No API key or password is typed in chat.
 
 ## What readers are told
 

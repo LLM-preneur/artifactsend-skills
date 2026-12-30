@@ -9,7 +9,7 @@ One link and one door for many documents. The sender sees who entered, who accep
 
 ## Step 1: tools
 
-This plugin adds the ArtifactSend MCP server (`make_data_room`, `room_report`). If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+This plugin adds the ArtifactSend MCP server (`make_data_room`, `room_report`). If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 ## Step 2: put each document in
 

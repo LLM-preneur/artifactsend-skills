@@ -11,7 +11,7 @@ Most follow-ups are sent on a calendar: three days later, "just checking in". Th
 
 Needs the ArtifactSend MCP server (`list_links`, `recent_activity`, `link_report`, `list_questions`, `link_for_person`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 

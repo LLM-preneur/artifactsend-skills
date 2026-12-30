@@ -72,7 +72,7 @@ The guide, the deck and the investment memo sit at the top of the room, in no fo
 
 Needs the ArtifactSend MCP server (`send_artifact`, `make_data_room`, `update_room`, `room_report`, `answer_room_question`). If missing, the user adds it once and signs in with OAuth in the browser:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token.
 
