@@ -1,4 +1,4 @@
-// The Cursor edition of the plugin (cursor/artifactsend), made from plugins/artifactsend so the skills stay the same.
+// The Grok Build (called Cursor until Nov 30, 2026) edition of the plugin (cursor/artifactsend), made from plugins/artifactsend so the skills stay the same.
 // Only the sign-in step, the price line and the listing words differ. plugins/artifactsend belongs to the Claude
 // directory and is never changed here. Run after changing a skill: node cursor/build.mjs
 import { cpSync, rmSync, readdirSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
@@ -6,8 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 
 const root = fileURLToPath(new URL('..', import.meta.url)), from = join(root, 'plugins/artifactsend'), out = join(root, 'cursor/artifactsend');
-const HOW = 'open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.';
-const PRICE = 'Sending, updating and per-person links from Cursor are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro.';
+const HOW = 'open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.';
+const PRICE = 'Sending, updating and per-person links from Grok Build are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro.';
 const SWAPS = [
   [/The first time, run `\/mcp`, choose artifactsend and sign in\./g, 'If its tools are missing, ask the user to sign in once: ' + HOW],
   [/Run `\/mcp`, choose `artifactsend` and sign in\./g, 'To sign in, ' + HOW],

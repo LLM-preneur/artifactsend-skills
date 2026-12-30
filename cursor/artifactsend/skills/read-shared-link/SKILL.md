@@ -10,7 +10,7 @@ Someone sent the user an ArtifactSend link. The user's AI can read it as the use
 ## Step 1: connect once
 
 - With the ArtifactSend MCP server (`open_link`, `read_shared`, `ask_shared`): use it.
-- This plugin adds that server. If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin adds that server. If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 ## Step 2: open it
 

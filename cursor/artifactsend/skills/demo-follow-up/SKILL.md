@@ -28,7 +28,7 @@ Show the user the recap. Do not continue with `[open]` items the user has not se
 
 Needs the ArtifactSend MCP server (`send_artifact`, `start_upload`, `link_for_person`, `link_report`, `list_questions`). If the tools are missing, the user signs in once with OAuth in the browser:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token. If a call fails, show the error. Never invent a link.
 

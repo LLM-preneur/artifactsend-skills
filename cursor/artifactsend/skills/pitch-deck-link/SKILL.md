@@ -18,7 +18,7 @@ ArtifactSend shares a deck as a link and shows the founder who opened it, time p
 
 Look for the ArtifactSend tools (`send_artifact`, `link_report`). If they are missing, ask the user to sign in once. It uses OAuth in the browser, so no key or token ever passes through the chat or a command:
 
-- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
+- This plugin includes the ArtifactSend connector. To sign in, open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email.
 
 Never ask for a password, key or token, never read one from the environment, and never put one in a command.
 
@@ -56,6 +56,6 @@ An `email` door names who typed that address. Only `verified` proves it. No reco
 
 ## Price
 
-Links, readers, reports and data rooms are free and unlimited. Sending, updating and per-person links from Cursor are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=pitch-deck-link
+Links, readers, reports and data rooms are free and unlimited. Sending, updating and per-person links from Grok Build are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=pitch-deck-link
 
 For every setting, file type and large uploads, use the `share-with-tracking` skill from this repository.

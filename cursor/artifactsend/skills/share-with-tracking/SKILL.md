@@ -18,7 +18,7 @@ ArtifactSend shares any finished file or page as a tracked link, so the sender k
 
 ## Step 1: sign in once
 
-This plugin adds the ArtifactSend MCP server (`send_artifact`, `link_report`). If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Cursor, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email. Never ask for a password or token in chat.
+This plugin adds the ArtifactSend MCP server (`send_artifact`, `link_report`). If its tools are missing, ask the user to sign in once: open **Customize** from the sidebar in Grok Build, find the `artifactsend` MCP server and connect it. A browser window opens to sign in with Google or email. Never ask for a password or token in chat.
 
 ## Step 2: pick the exact thing to send
 
@@ -103,4 +103,4 @@ Use `start_upload` with the file name and the door settings. Its tool descriptio
 
 ## Price
 
-Links, readers, doors, reports and data rooms in the app are free and unlimited. Sending, updating and per-person links from Cursor are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. AI answers to readers are paid per answer. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=share-with-tracking
+Links, readers, doors, reports and data rooms in the app are free and unlimited. Sending, updating and per-person links from Grok Build are free. Reports and lists use the $1 of free credit each account gets, 2 cents each, and are unlimited on Pro. AI answers to readers are paid per answer. Details: https://artifactsend.com/pricing?utm_source=skill&utm_medium=agent&utm_campaign=share-with-tracking
