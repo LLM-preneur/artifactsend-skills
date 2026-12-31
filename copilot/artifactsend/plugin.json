@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
   "name": "artifactsend",
   "displayName": "ArtifactSend",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Pull request walkthroughs, spec reviews, prototype tests, recurring reports and diagrams, published as one page that people outside the repository can open and comment on. The agent reads the comments back into the session and updates the same link.",
   "author": {
     "name": "ArtifactSend",
