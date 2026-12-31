@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "artifactsend",
+  "displayName": "ArtifactSend",
+  "version": "1.0.0",
+  "description": "Pull request walkthroughs, spec reviews, prototype tests, recurring reports and diagrams, published as one page that people outside the repository can open and comment on. The agent reads the comments back into the session and updates the same link.",
+  "author": {
+    "name": "ArtifactSend",
+    "url": "https://artifactsend.com"
+  },
+  "homepage": "https://artifactsend.com/developers",
+  "repository": "https://github.com/LLM-preneur/artifactsend-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://artifactsend.com/privacy",
+  "keywords": [
+    "pull-request",
+    "code-review",
+    "spec-review",
+    "prototyping",
+    "user-testing",
+    "reporting",
+    "diagrams",
+    "mermaid",
+    "mcp"
+  ]
+}
